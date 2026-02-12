@@ -86,7 +86,10 @@ class GitHubIssueCollector:
         state: str = 'closed',
         since: Optional[datetime] = None,
         language_filter: Optional[str] = None,
-        extract_imports: bool = False
+        extract_imports: bool = False,
+        check_log_path: Optional[str] = None,
+        recheck_updated: bool = False,
+        force_recheck: bool = False
     ) -> List[IssueData]:
         """
         Collect issues with their fixes
@@ -122,6 +125,13 @@ class GitHubIssueCollector:
         self.log(f"   Language: {repo_language}")
         self.log(f"   Test Framework: {test_framework}")
         
+        # Load check log (if enabled)
+        check_log = None
+        repo_log = None
+        if check_log_path:
+            check_log = self._load_check_log(check_log_path)
+            repo_log = check_log["repos"].setdefault(repo_name, {})
+
         # Fetch issues
         # Build kwargs for get_issues (only include since if provided)
         issue_kwargs = {
@@ -147,6 +157,25 @@ class GitHubIssueCollector:
             if issue.pull_request:
                 continue
             
+            if repo_log is not None:
+                log_entry = repo_log.get(str(issue.number))
+                if log_entry and not force_recheck:
+                    if recheck_updated and log_entry.get("pr_number") and log_entry.get("pr_updated_at"):
+                        try:
+                            pr = repo.get_pull(log_entry["pr_number"])
+                            pr_updated_at = pr.updated_at.isoformat() if pr.updated_at else None
+                            if pr_updated_at and pr_updated_at <= log_entry["pr_updated_at"]:
+                                self.log(f"\n⏭️  Skipping issue #{issue.number} (already checked, PR unchanged)")
+                                skipped += 1
+                                continue
+                        except Exception as e:
+                            self.log(f"\n⚠️  Could not recheck PR for issue #{issue.number}: {e}")
+                            self.log("   Re-processing issue due to recheck failure")
+                    else:
+                        self.log(f"\n⏭️  Skipping issue #{issue.number} (already checked)")
+                        skipped += 1
+                        continue
+
             self.log(f"\n🔍 Processing issue #{issue.number}: {issue.title[:60]}...")
             
             # Find fixing PR
@@ -154,6 +183,16 @@ class GitHubIssueCollector:
             
             if not fix_pr:
                 self.log(f"   ⏭️  Skipped: No fixing PR found")
+                if repo_log is not None:
+                    self._update_check_log(
+                        check_log,
+                        repo_log,
+                        repo_name,
+                        issue.number,
+                        result="no_pr",
+                        issue=issue
+                    )
+                    self._save_check_log(check_log_path, check_log)
                 skipped += 1
                 continue
             
@@ -171,6 +210,17 @@ class GitHubIssueCollector:
             
             if not code_data['buggy_files']:
                 self.log(f"   ⏭️  Skipped: No relevant code files found")
+                if repo_log is not None:
+                    self._update_check_log(
+                        check_log,
+                        repo_log,
+                        repo_name,
+                        issue.number,
+                        result="no_code",
+                        issue=issue,
+                        pr=fix_pr
+                    )
+                    self._save_check_log(check_log_path, check_log)
                 skipped += 1
                 continue
             
@@ -219,6 +269,18 @@ class GitHubIssueCollector:
             
             dataset.append(issue_data)
             processed += 1
+
+            if repo_log is not None:
+                self._update_check_log(
+                    check_log,
+                    repo_log,
+                    repo_name,
+                    issue.number,
+                    result="collected",
+                    issue=issue,
+                    pr=fix_pr
+                )
+                self._save_check_log(check_log_path, check_log)
             
             self.log(f"   ✅ Added to dataset ({processed}/{max_issues})")
         
@@ -230,6 +292,59 @@ class GitHubIssueCollector:
         self.log(f"{'='*70}")
         
         return dataset
+
+    def _load_check_log(self, path: str) -> Dict:
+        """Load or initialize issue check log"""
+        if not path:
+            return {"version": 1, "updated_at": datetime.now().isoformat(), "repos": {}}
+        if not os.path.exists(path):
+            return {"version": 1, "updated_at": datetime.now().isoformat(), "repos": {}}
+        try:
+            with open(path, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+            if not isinstance(data, dict):
+                raise ValueError("Invalid log format")
+            data.setdefault("version", 1)
+            data.setdefault("updated_at", datetime.now().isoformat())
+            data.setdefault("repos", {})
+            return data
+        except Exception as e:
+            self.log(f"⚠️  Warning: Could not read check log, starting fresh: {e}")
+            return {"version": 1, "updated_at": datetime.now().isoformat(), "repos": {}}
+
+    def _save_check_log(self, path: str, data: Dict):
+        """Persist issue check log to disk"""
+        if not path:
+            return
+        data["updated_at"] = datetime.now().isoformat()
+        try:
+            with open(path, 'w', encoding='utf-8') as f:
+                json.dump(data, f, indent=2, ensure_ascii=False)
+        except Exception as e:
+            self.log(f"⚠️  Warning: Could not write check log: {e}")
+
+    def _update_check_log(
+        self,
+        log_data: Dict,
+        repo_log: Dict,
+        repo_name: str,
+        issue_number: int,
+        result: str,
+        issue: Optional[Issue] = None,
+        pr: Optional[PullRequest] = None
+    ):
+        """Update check log entry for a single issue"""
+        entry = {
+            "issue_number": issue_number,
+            "last_checked_at": datetime.now().isoformat(),
+            "result": result
+        }
+        if issue is not None:
+            entry["issue_updated_at"] = issue.updated_at.isoformat() if issue.updated_at else None
+        if pr is not None:
+            entry["pr_number"] = pr.number
+            entry["pr_updated_at"] = pr.updated_at.isoformat() if pr.updated_at else None
+        repo_log[str(issue_number)] = entry
     
     def _find_fixing_pr(self, repo: Repository, issue: Issue) -> Optional[PullRequest]:
         """Find PR that fixes this issue"""
@@ -839,6 +954,21 @@ def main():
         action="store_true",
         help="Extract import statements for smart relationship analysis (slower)"
     )
+    parser.add_argument(
+        "--check-log",
+        help="Path to issue check log (default: .issue_check_log.json)",
+        default=".issue_check_log.json"
+    )
+    parser.add_argument(
+        "--recheck-updated",
+        action="store_true",
+        help="Recheck issues only if their fixing PR was updated since last run"
+    )
+    parser.add_argument(
+        "--force-recheck",
+        action="store_true",
+        help="Recheck all issues, even if already logged"
+    )
     
     args = parser.parse_args()
     
@@ -865,7 +995,10 @@ def main():
         max_issues=args.max_issues,
         state=args.state,
         language_filter=args.language,
-        extract_imports=args.extract_imports
+        extract_imports=args.extract_imports,
+        check_log_path=args.check_log,
+        recheck_updated=args.recheck_updated,
+        force_recheck=args.force_recheck
     )
     
     if not dataset:

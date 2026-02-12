@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updated_at": "2026-02-11T22:10:54.750453",
+  "repos": {
+    "agentscope-ai/agentscope": {
+      "1189": {
+        "issue_number": 1189,
+        "last_checked_at": "2026-02-11T22:08:12.953889",
+        "result": "no_pr",
+        "issue_updated_at": "2026-02-07T12:49:37+00:00"
+      },
+      "1183": {
+        "issue_number": 1183,
+        "last_checked_at": "2026-02-11T22:09:32.940757",
+        "result": "no_pr",
+        "issue_updated_at": "2026-02-10T10:05:27+00:00"
+      },
+      "1136": {
+        "issue_number": 1136,
+        "last_checked_at": "2026-02-11T22:10:54.750426",
+        "result": "no_pr",
+        "issue_updated_at": "2026-01-20T06:51:11+00:00"
+      }
+    }
+  }
+}
