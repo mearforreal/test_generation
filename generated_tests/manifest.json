@@ -1,0 +1,37 @@
+[
+  {
+    "issue_number": 1136,
+    "test_file": "generated_tests\\test_issue_1136.py",
+    "suggested_path": "tests/test_issue_1136.py",
+    "pre_fix_sha": "cdf327a2a14b9ba01ef64e1863c2d9574a05f541",
+    "merge_commit_sha": "1c083025aed19c54d2894cfc7de7e9f3f60a0a80"
+  },
+  {
+    "issue_number": 1037,
+    "test_file": "generated_tests\\test_issue_1037.py",
+    "suggested_path": "tests/test_issue_1037.py",
+    "pre_fix_sha": "2af34309846ef3a31c6dcb096fdf5f8b809f3ec8",
+    "merge_commit_sha": "dd05db2f3324d16ee8c795bfce321384568f22fc"
+  },
+  {
+    "issue_number": 959,
+    "test_file": "generated_tests\\test_issue_959.py",
+    "suggested_path": "tests/test_issue_959.py",
+    "pre_fix_sha": "a2bf80ec96e29cb760ac6d4018680d6af68c9416",
+    "merge_commit_sha": "5bc937a771aa8442b2b97dbb44443598c93bc2ce"
+  },
+  {
+    "issue_number": 923,
+    "test_file": "generated_tests\\test_issue_923.py",
+    "suggested_path": "tests/test_issue_923.py",
+    "pre_fix_sha": "873cfe20252b4cba4fa63a5fc02f5fd5af97d46d",
+    "merge_commit_sha": "233915dee2d12b8483fcc5b600439145eca453d5"
+  },
+  {
+    "issue_number": 780,
+    "test_file": "generated_tests\\test_issue_780.py",
+    "suggested_path": "tests/test_issue_780.py",
+    "pre_fix_sha": "f05ae7f832403eeac4aa962018e5df500de94c48",
+    "merge_commit_sha": "f40cf8e0df250b0e2a34857b437acdbdfd9a67be"
+  }
+]

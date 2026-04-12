@@ -103,6 +103,7 @@ def run_test_at_commit(clone_dir, commit_sha, test_source, suggested_path, label
     test_cmd = detect_test_command(clone_dir, suggested_path)
     print(f"  Running: {test_cmd}")
     result = run_command(test_cmd, cwd=clone_dir, timeout=TIMEOUT_SECONDS)
+    print(result)
     passed = result["returncode"] == 0
 
     status_icon = "✓ PASS" if passed else "✗ FAIL"
@@ -341,7 +342,7 @@ Fix the test so it achieves **FAIL-TO-PASS**:
 
 # ─── Main Verification with Retry Loop ───────────────────────────
 
-def verify_single_test(repo_url, test_info, bug_data=None, workspace="workspace"):
+def verify_single_test(repo_url, test_info, bug_data=None, workspace="workspace_sherlock"):
     """
     Verify a test with iterative retry:
     1. Run fail-to-pass check
@@ -397,6 +398,7 @@ def verify_single_test(repo_url, test_info, bug_data=None, workspace="workspace"
             clone_dir, fix_sha, current_test_source, suggested_path,
             label="Post-fix (fixed)"
         )
+        print(post_result)
 
         if post_passed is None:
             return {"issue": issue, "status": "CHECKOUT_FAILED", "error": str(post_result)}
@@ -560,12 +562,12 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python verify_tests.py <repo_url> [manifest] [bugs_file]")
         print("  repo_url:  https://github.com/owner/repo.git")
-        print("  manifest:  generated_tests/manifest.json (default)")
+        print("  manifest:  generated_tests_sherlock/manifest.json (default)")
         print("  bugs_file: collected_bugs.json (default)")
         sys.exit(1)
 
     repo_url = sys.argv[1]
-    manifest = sys.argv[2] if len(sys.argv) > 2 else "generated_tests/manifest.json"
+    manifest = sys.argv[2] if len(sys.argv) > 2 else "generated_tests_sherlock/manifest.json"
     bugs_file = sys.argv[3] if len(sys.argv) > 3 else "collected_bugs.json"
 
     verify_all(repo_url, manifest_path=manifest, bugs_file=bugs_file)

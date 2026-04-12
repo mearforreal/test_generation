@@ -1,0 +1,1648 @@
+{
+  "completed": {
+    "2799": {
+      "issue_number": 2799,
+      "test_file": "generated_tests_sherlock\\test_issue_2799.py",
+      "suggested_path": "tests/test_issue_2799.py",
+      "pre_fix_sha": "8f8ebf3c150ec780a9c6ed2da2f713538ea8f22a",
+      "merge_commit_sha": "9d6c47fdb47eb4d1ec48d4c393b4b5db8f3573ca",
+      "generated_at": "2026-04-10T22:28:08.874829"
+    },
+    "2759": {
+      "issue_number": 2759,
+      "test_file": "generated_tests_sherlock\\test_issue_2759.py",
+      "suggested_path": "tests/test_issue_2759.py",
+      "pre_fix_sha": "8f1308b90d2b79296ce78d666e53d9be919efe02",
+      "merge_commit_sha": "b091072ada791e9c767d959dd09789982d59d0a2",
+      "generated_at": "2026-04-10T22:28:22.216429"
+    },
+    "2635": {
+      "issue_number": 2635,
+      "test_file": "generated_tests_sherlock\\test_issue_2635.py",
+      "suggested_path": "tests/test_issue_2635.py",
+      "pre_fix_sha": "842ae1f754c7af46f06dd31ae168c1d9793da768",
+      "merge_commit_sha": "e856b05c2c7fc8040c1b487258570c89605888aa",
+      "generated_at": "2026-04-10T22:28:52.505387"
+    },
+    "2692": {
+      "issue_number": 2692,
+      "test_file": "generated_tests_sherlock\\test_issue_2692.py",
+      "suggested_path": "tests/test_issue_2692.py",
+      "pre_fix_sha": "3eeba790fd4e00848bba14bacdb9d65506adaf0b",
+      "merge_commit_sha": "6c0c273a0b849c0c53e81840294f42cde3d4ba72",
+      "generated_at": "2026-04-10T22:29:30.917543"
+    },
+    "2634": {
+      "issue_number": 2634,
+      "test_file": "generated_tests_sherlock\\test_issue_2634.py",
+      "suggested_path": "tests/test_issue_2634.py",
+      "pre_fix_sha": "885c43b8af326f9689c8d0c9a738265a2022bdc3",
+      "merge_commit_sha": "d1867b1b515d6f911e2cd2dafb1acad9ea420e50",
+      "generated_at": "2026-04-10T22:30:00.455630"
+    },
+    "2669": {
+      "issue_number": 2669,
+      "test_file": "generated_tests_sherlock\\test_issue_2669.py",
+      "suggested_path": "tests/test_issue_2669.py",
+      "pre_fix_sha": "43b3736b7537a7e74eeac01d70e93c268aed6ed0",
+      "merge_commit_sha": "457e16e84ff01c743076d80425fa476214b79b08",
+      "generated_at": "2026-04-10T22:30:27.004184"
+    },
+    "2642": {
+      "issue_number": 2642,
+      "test_file": "generated_tests_sherlock\\test_issue_2642.py",
+      "suggested_path": "tests/test_issue_2642.py",
+      "pre_fix_sha": "08aabdad7621288398a05a5c3499a3dc930ce7a6",
+      "merge_commit_sha": "bced3242f3d97aea2b5b9d117916a4a7df02ed1e",
+      "generated_at": "2026-04-10T22:30:49.568038"
+    },
+    "2671": {
+      "issue_number": 2671,
+      "test_file": "generated_tests_sherlock\\test_issue_2671.py",
+      "suggested_path": "tests/test_issue_2671.py",
+      "pre_fix_sha": "ce5de20f80de1467f060e27115b4b74bf5e61b5f",
+      "merge_commit_sha": "2c9a54438a7439d739128440922557d3f93fadc8",
+      "generated_at": "2026-04-10T22:31:15.469450"
+    },
+    "1366": {
+      "issue_number": 1366,
+      "test_file": "generated_tests_sherlock\\test_issue_1366.py",
+      "suggested_path": "tests/test_issue_1366.py",
+      "pre_fix_sha": "a2c630ee31c3854c14937c00241bd335b0b2a1a3",
+      "merge_commit_sha": "a4c0fb05aa1873d06c3740b7f19df82c90a814d4",
+      "generated_at": "2026-04-10T22:31:40.646097"
+    },
+    "2161": {
+      "issue_number": 2161,
+      "test_file": "generated_tests_sherlock\\test_issue_2161.py",
+      "suggested_path": "tests/test_issue_2161.py",
+      "pre_fix_sha": "94838863fd926c23f7686f6a6dde3e3c6261498e",
+      "merge_commit_sha": "bd49aac9d1497c25ed9c4c4e561c2fa24b474576",
+      "generated_at": "2026-04-10T22:32:13.022770"
+    },
+    "2569": {
+      "issue_number": 2569,
+      "test_file": "generated_tests_sherlock\\test_issue_2569.py",
+      "suggested_path": "tests/test_issue_2569.py",
+      "pre_fix_sha": "a88adb048824bc7df7eba9dee6eabaa44f5d56cf",
+      "merge_commit_sha": "d2835e56a4d5d2d7ee652d66d45f32ce818376dc",
+      "generated_at": "2026-04-10T22:32:33.626819"
+    },
+    "2646": {
+      "issue_number": 2646,
+      "test_file": "generated_tests_sherlock\\test_issue_2646.py",
+      "suggested_path": "tests/test_issue_2646.py",
+      "pre_fix_sha": "1be25e70df8d63f590a88c421290bff8038229a6",
+      "merge_commit_sha": "e774b08dc556e3cfaa44d79876666d66b3ac626a",
+      "generated_at": "2026-04-10T22:32:51.206708"
+    },
+    "2612": {
+      "issue_number": 2612,
+      "test_file": "generated_tests_sherlock\\test_issue_2612.py",
+      "suggested_path": "tests/test_issue_2612.py",
+      "pre_fix_sha": "80080cd57c784d33ec1fdb4ac8f465c1c3cbf078",
+      "merge_commit_sha": "d1ae33da838c8d7427e2a817ed033df14fd72736",
+      "generated_at": "2026-04-10T22:33:42.066637"
+    },
+    "2630": {
+      "issue_number": 2630,
+      "test_file": "generated_tests_sherlock\\test_issue_2630.py",
+      "suggested_path": "tests/test_issue_2630.py",
+      "pre_fix_sha": "220ebf935c95ae40631e6c7dc835edaba2f719b7",
+      "merge_commit_sha": "9000575f7c8347081a1974a15ad8f83ab54a5b17",
+      "generated_at": "2026-04-10T22:34:03.447084"
+    },
+    "2637": {
+      "issue_number": 2637,
+      "test_file": "generated_tests_sherlock\\test_issue_2637.py",
+      "suggested_path": "tests/test_issue_2637.py",
+      "pre_fix_sha": "d3076cdfe0115e9fd076b917ebeec96891b77a59",
+      "merge_commit_sha": "80080cd57c784d33ec1fdb4ac8f465c1c3cbf078",
+      "generated_at": "2026-04-10T22:34:33.778011"
+    },
+    "2418": {
+      "issue_number": 2418,
+      "test_file": "generated_tests_sherlock\\test_issue_2418.py",
+      "suggested_path": "tests/test_issue_2418.py",
+      "pre_fix_sha": "d2835e56a4d5d2d7ee652d66d45f32ce818376dc",
+      "merge_commit_sha": "eccdf80b95620e2bd4f1f6e59cbf234f411af501",
+      "generated_at": "2026-04-10T22:34:51.667867"
+    },
+    "2319": {
+      "issue_number": 2319,
+      "test_file": "generated_tests_sherlock\\test_issue_2319.py",
+      "suggested_path": "tests/test_issue_2319.py",
+      "pre_fix_sha": "4423230c117a5c931a1c854d722609160bf5fcb3",
+      "merge_commit_sha": "4ba1632684b178472a07c0b1bb27f4dc1be75a01",
+      "generated_at": "2026-04-10T22:35:16.350879"
+    },
+    "2196": {
+      "issue_number": 2196,
+      "test_file": "generated_tests_sherlock\\test_issue_2196.py",
+      "suggested_path": "tests/test_issue_2196.py",
+      "pre_fix_sha": "7379ba7b197038eae07e9c0dd09a75062bfa12a5",
+      "merge_commit_sha": "f32f4ffaeeab2a804321bd567088ac3fae615038",
+      "generated_at": "2026-04-10T22:35:44.072356"
+    },
+    "2374": {
+      "issue_number": 2374,
+      "test_file": "generated_tests_sherlock\\test_issue_2374.py",
+      "suggested_path": "tests/test_issue_2374.py",
+      "pre_fix_sha": "a688e268b30bc6dc104361330d577c17823abafd",
+      "merge_commit_sha": "a985a0891eccaa132187d05e8b604a6f2b972de0",
+      "generated_at": "2026-04-10T22:36:06.153311"
+    },
+    "2478": {
+      "issue_number": 2478,
+      "test_file": "generated_tests_sherlock\\test_issue_2478.py",
+      "suggested_path": "tests/test_issue_2478.py",
+      "pre_fix_sha": "9f5b7e1846e5610616791c2174f2003a3555d41b",
+      "merge_commit_sha": "e5e0da00fee0f21be3dd6f56a7a6be47ba5c31a6",
+      "generated_at": "2026-04-10T22:36:54.093687"
+    },
+    "2531": {
+      "issue_number": 2531,
+      "test_file": "generated_tests_sherlock\\test_issue_2531.py",
+      "suggested_path": "tests/test_issue_2531.py",
+      "pre_fix_sha": "96aa12c140ca5bb116d8faf614f8f4a309284a29",
+      "merge_commit_sha": "05afac7082e57c418711f18310e3de9de8af7fcf",
+      "generated_at": "2026-04-10T22:37:13.357149"
+    },
+    "2242": {
+      "issue_number": 2242,
+      "test_file": "generated_tests_sherlock\\test_issue_2242.py",
+      "suggested_path": "tests/test_issue_2242.py",
+      "pre_fix_sha": "46023a86b6c0e4aa2d21ce6981ae3f1fbf9c174b",
+      "merge_commit_sha": "18bae485aeb823f2208a9ad3566f95edb58685b9",
+      "generated_at": "2026-04-10T22:37:54.543947"
+    },
+    "2532": {
+      "issue_number": 2532,
+      "test_file": "generated_tests_sherlock\\test_issue_2532.py",
+      "suggested_path": "tests/test_issue_2532.py",
+      "pre_fix_sha": "9646055560df1ab1e13e97fc47a8453723add61d",
+      "merge_commit_sha": "5113dcfb365232a842e4c6cfbcec1bad603b4afe",
+      "generated_at": "2026-04-10T22:38:14.742599"
+    },
+    "2494": {
+      "issue_number": 2494,
+      "test_file": "generated_tests_sherlock\\test_issue_2494.py",
+      "suggested_path": "tests/test_issue_2494.py",
+      "pre_fix_sha": "9646055560df1ab1e13e97fc47a8453723add61d",
+      "merge_commit_sha": "5113dcfb365232a842e4c6cfbcec1bad603b4afe",
+      "generated_at": "2026-04-10T22:38:41.683224"
+    },
+    "2492": {
+      "issue_number": 2492,
+      "test_file": "generated_tests_sherlock\\test_issue_2492.py",
+      "suggested_path": "tests/test_issue_2492.py",
+      "pre_fix_sha": "9646055560df1ab1e13e97fc47a8453723add61d",
+      "merge_commit_sha": "5113dcfb365232a842e4c6cfbcec1bad603b4afe",
+      "generated_at": "2026-04-10T22:39:04.576918"
+    },
+    "2495": {
+      "issue_number": 2495,
+      "test_file": "generated_tests_sherlock\\test_issue_2495.py",
+      "suggested_path": "tests/test_issue_2495.py",
+      "pre_fix_sha": "9646055560df1ab1e13e97fc47a8453723add61d",
+      "merge_commit_sha": "5113dcfb365232a842e4c6cfbcec1bad603b4afe",
+      "generated_at": "2026-04-10T22:39:40.710717"
+    },
+    "2458": {
+      "issue_number": 2458,
+      "test_file": "generated_tests_sherlock\\test_issue_2458.py",
+      "suggested_path": "tests/test_issue_2458.py",
+      "pre_fix_sha": "5c62b2ab1b81fe7657c7f0c941e6da68fc9721ec",
+      "merge_commit_sha": "19ae05d68a644e00897dc06677d8f41987083560",
+      "generated_at": "2026-04-10T22:40:04.287915"
+    },
+    "2475": {
+      "issue_number": 2475,
+      "test_file": "generated_tests_sherlock\\test_issue_2475.py",
+      "suggested_path": "tests/test_issue_2475.py",
+      "pre_fix_sha": "1ddfc08d7d18966bebafc47b0d68d55675cb06b5",
+      "merge_commit_sha": "5c62b2ab1b81fe7657c7f0c941e6da68fc9721ec",
+      "generated_at": "2026-04-10T22:40:21.246161"
+    },
+    "2474": {
+      "issue_number": 2474,
+      "test_file": "generated_tests_sherlock\\test_issue_2474.py",
+      "suggested_path": "tests/test_issue_2474.py",
+      "pre_fix_sha": "cca68bb9ab08ff08b15065063f822df7afc43965",
+      "merge_commit_sha": "1ddfc08d7d18966bebafc47b0d68d55675cb06b5",
+      "generated_at": "2026-04-10T22:40:38.262364"
+    },
+    "2512": {
+      "issue_number": 2512,
+      "test_file": "generated_tests_sherlock\\test_issue_2512.py",
+      "suggested_path": "tests/test_issue_2512.py",
+      "pre_fix_sha": "d6db0f7d794f32cb9c7248e3d410f1ed0bf18137",
+      "merge_commit_sha": "cca68bb9ab08ff08b15065063f822df7afc43965",
+      "generated_at": "2026-04-10T22:41:05.520280"
+    },
+    "2505": {
+      "issue_number": 2505,
+      "test_file": "generated_tests_sherlock\\test_issue_2505.py",
+      "suggested_path": "tests/test_issue_2505.py",
+      "pre_fix_sha": "d60562130c0e04579d1cfea7dd7da13073598945",
+      "merge_commit_sha": "d6db0f7d794f32cb9c7248e3d410f1ed0bf18137",
+      "generated_at": "2026-04-10T22:41:27.638349"
+    },
+    "2396": {
+      "issue_number": 2396,
+      "test_file": "generated_tests_sherlock\\test_issue_2396.py",
+      "suggested_path": "tests/test_issue_2396.py",
+      "pre_fix_sha": "1912cbdea46f59e4a36b38c8111af93795a4caa5",
+      "merge_commit_sha": "7569758c9f3512afb788a3d7842de64cc8e06d8a",
+      "generated_at": "2026-04-10T22:41:43.436055"
+    },
+    "2302": {
+      "issue_number": 2302,
+      "test_file": "generated_tests_sherlock\\test_issue_2302.py",
+      "suggested_path": "tests/test_issue_2302.py",
+      "pre_fix_sha": "b8bdfd8601f2aefca0825c50c11e7653112efd97",
+      "merge_commit_sha": "072b581f98fc450ab6afe3d10d1c3fc71d4cabb2",
+      "generated_at": "2026-04-10T22:42:01.744402"
+    },
+    "1797": {
+      "issue_number": 1797,
+      "test_file": "generated_tests_sherlock\\test_issue_1797.py",
+      "suggested_path": "tests/test_issue_1797.py",
+      "pre_fix_sha": "122082a602bab6bf7e04840e9b7510a2b259aaac",
+      "merge_commit_sha": "667289a23aa2561daeb55822c9377f4b50aebf88",
+      "generated_at": "2026-04-10T22:42:32.789015"
+    },
+    "2363": {
+      "issue_number": 2363,
+      "test_file": "generated_tests_sherlock\\test_issue_2363.py",
+      "suggested_path": "tests/test_issue_2363.py",
+      "pre_fix_sha": "98fbd525ee73a45ef435f8da7aa0692313a1c989",
+      "merge_commit_sha": "4d7e40ba789d0add80f1545f7b187108efbc479f",
+      "generated_at": "2026-04-10T22:42:56.352542"
+    },
+    "2338": {
+      "issue_number": 2338,
+      "test_file": "generated_tests_sherlock\\test_issue_2338.py",
+      "suggested_path": "tests/test_issue_2338.py",
+      "pre_fix_sha": "662d80e1a69f12a44c1424723c4eaf5c32f7c175",
+      "merge_commit_sha": "cf393b8fec3f4345d23e8890e8eb36fc49b81432",
+      "generated_at": "2026-04-10T22:43:21.800737"
+    },
+    "2354": {
+      "issue_number": 2354,
+      "test_file": "generated_tests_sherlock\\test_issue_2354.py",
+      "suggested_path": "tests/test_issue_2354.py",
+      "pre_fix_sha": "06b062c1220aa82f65dde53be2a3e3e0e0c9ebfb",
+      "merge_commit_sha": "662d80e1a69f12a44c1424723c4eaf5c32f7c175",
+      "generated_at": "2026-04-10T22:44:15.991827"
+    },
+    "2266": {
+      "issue_number": 2266,
+      "test_file": "generated_tests_sherlock\\test_issue_2266.py",
+      "suggested_path": "tests/test_issue_2266.py",
+      "pre_fix_sha": "08aad5a75572c1bf0c8988f200843eb9af720e28",
+      "merge_commit_sha": "8f5d60175867557b1ddc0ef97ad2d5c27223e62c",
+      "generated_at": "2026-04-10T22:44:54.136292"
+    },
+    "1744": {
+      "issue_number": 1744,
+      "test_file": "generated_tests_sherlock\\test_issue_1744.py",
+      "suggested_path": "tests/test_issue_1744.py",
+      "pre_fix_sha": "dc2b3ed20da5e50d3e17b48d09f2d921e69b1fa0",
+      "merge_commit_sha": "c9c97e589107491e30e498f794f59c33d6869136",
+      "generated_at": "2026-04-10T22:45:23.520651"
+    },
+    "869": {
+      "issue_number": 869,
+      "test_file": "generated_tests_sherlock\\test_issue_869.py",
+      "suggested_path": "tests/test_issue_869.py",
+      "pre_fix_sha": "7d42be795f837dcea7711203973a26a548d6d632",
+      "merge_commit_sha": "508c33cf8f638c79fb5a66e1038afc5d2bda4ab0",
+      "generated_at": "2026-04-10T22:46:00.171993"
+    },
+    "2353": {
+      "issue_number": 2353,
+      "test_file": "generated_tests_sherlock\\test_issue_2353.py",
+      "suggested_path": "tests/test_issue_2353.py",
+      "pre_fix_sha": "e94e00af5307800b92d1b82cf6c5223a654b6e34",
+      "merge_commit_sha": "08aad5a75572c1bf0c8988f200843eb9af720e28",
+      "generated_at": "2026-04-10T22:46:19.020477"
+    },
+    "2336": {
+      "issue_number": 2336,
+      "test_file": "generated_tests_sherlock\\test_issue_2336.py",
+      "suggested_path": "tests/test_issue_2336.py",
+      "pre_fix_sha": "3804fd9a910c26128d2bbf74faae7130a3a89805",
+      "merge_commit_sha": "1410a500cfa19364b1bb32696345a0391bb05eff",
+      "generated_at": "2026-04-10T22:46:32.440973"
+    },
+    "2317": {
+      "issue_number": 2317,
+      "test_file": "generated_tests_sherlock\\test_issue_2317.py",
+      "suggested_path": "tests/test_issue_2317.py",
+      "pre_fix_sha": "bd46baa639c66960cd7162ebcb07e094d55e41e6",
+      "merge_commit_sha": "3804fd9a910c26128d2bbf74faae7130a3a89805",
+      "generated_at": "2026-04-10T22:46:52.593669"
+    },
+    "2332": {
+      "issue_number": 2332,
+      "test_file": "generated_tests_sherlock\\test_issue_2332.py",
+      "suggested_path": "tests/test_issue_2332.py",
+      "pre_fix_sha": "c64e7954473b70a3834a94d217a0a45b094d4b82",
+      "merge_commit_sha": "0d3e8b119bc02e773cdd7dc58e36c101d867b8fa",
+      "generated_at": "2026-04-10T22:47:11.221031"
+    },
+    "2322": {
+      "issue_number": 2322,
+      "test_file": "generated_tests_sherlock\\test_issue_2322.py",
+      "suggested_path": "tests/test_issue_2322.py",
+      "pre_fix_sha": "d4b57510f1f2ee10a5423bbed15e2136509185a6",
+      "merge_commit_sha": "0e5769154c7da125d6391b30dcef24bcdca73aa6",
+      "generated_at": "2026-04-10T22:47:31.600094"
+    },
+    "2311": {
+      "issue_number": 2311,
+      "test_file": "generated_tests_sherlock\\test_issue_2311.py",
+      "suggested_path": "tests/test_issue_2311.py",
+      "pre_fix_sha": "7cd9f2acb0ae748bfd710a9fd15655ada8db7885",
+      "merge_commit_sha": "821062bb8117c38c00500fc672fee0eef97f83aa",
+      "generated_at": "2026-04-10T22:47:51.856646"
+    },
+    "2306": {
+      "issue_number": 2306,
+      "test_file": "generated_tests_sherlock\\test_issue_2306.py",
+      "suggested_path": "tests/test_issue_2306.py",
+      "pre_fix_sha": "f7075e1b64c4a79c7b768ae076b148c5e5e31c52",
+      "merge_commit_sha": "b89d65dbb2c9748ff98e6298ccf0a00a7a9120ce",
+      "generated_at": "2026-04-10T22:48:07.916401"
+    },
+    "2268": {
+      "issue_number": 2268,
+      "test_file": "generated_tests_sherlock\\test_issue_2268.py",
+      "suggested_path": "tests/test_issue_2268.py",
+      "pre_fix_sha": "f32fdaa93ad4ed90eb5c8ca12434a2b9b214afc5",
+      "merge_commit_sha": "0efcd4fa6a30b5a9fce199e512b639910517c371",
+      "generated_at": "2026-04-10T22:48:31.017001"
+    },
+    "2249": {
+      "issue_number": 2249,
+      "test_file": "generated_tests_sherlock\\test_issue_2249.py",
+      "suggested_path": "tests/test_issue_2249.py",
+      "pre_fix_sha": "06460635096566589684afbc68e34d0b946809c2",
+      "merge_commit_sha": "74a357613222bfe74f6b6c4d5b411cbeda528a94",
+      "generated_at": "2026-04-10T22:48:54.738241"
+    },
+    "2195": {
+      "issue_number": 2195,
+      "test_file": "generated_tests_sherlock\\test_issue_2195.py",
+      "suggested_path": "tests/test_issue_2195.py",
+      "pre_fix_sha": "c12304a71a8db130b669058568e2816e4f0c8818",
+      "merge_commit_sha": "9aa8242d9257a2a7bb00f91ccd6e9f5b3880a80f",
+      "generated_at": "2026-04-10T22:49:18.392638"
+    },
+    "2194": {
+      "issue_number": 2194,
+      "test_file": "generated_tests_sherlock\\test_issue_2194.py",
+      "suggested_path": "tests/test_issue_2194.py",
+      "pre_fix_sha": "2680cc85fb051f2b4e04ee8f0bbb6a2d5d9d575a",
+      "merge_commit_sha": "12590137f5292ef884f5fd8aef28812c56208c53",
+      "generated_at": "2026-04-10T22:49:39.677161"
+    },
+    "2153": {
+      "issue_number": 2153,
+      "test_file": "generated_tests_sherlock\\test_issue_2153.py",
+      "suggested_path": "tests/test_issue_2153.py",
+      "pre_fix_sha": "255c9dea8c1d4407fe9132ad42a1ffd9c42cf5cd",
+      "merge_commit_sha": "61ef8eb3c35b25406bb68cf6d6ba9b0005067b29",
+      "generated_at": "2026-04-10T22:50:03.802559"
+    },
+    "2158": {
+      "issue_number": 2158,
+      "test_file": "generated_tests_sherlock\\test_issue_2158.py",
+      "suggested_path": "tests/test_issue_2158.py",
+      "pre_fix_sha": "923fa4cd0ebe25f3e4a3410a2074c5e07374a6d4",
+      "merge_commit_sha": "25d445a6c50aed90cce6ca42417e28b52c597119",
+      "generated_at": "2026-04-10T22:50:37.752557"
+    },
+    "2152": {
+      "issue_number": 2152,
+      "test_file": "generated_tests_sherlock\\test_issue_2152.py",
+      "suggested_path": "tests/test_issue_2152.py",
+      "pre_fix_sha": "d678908c00f16c7f6c44efc0357cef713fa96739",
+      "merge_commit_sha": "7443de18e9091f334acd6c6e7387e2d3d1c8b8ac",
+      "generated_at": "2026-04-10T22:50:57.283527"
+    },
+    "2156": {
+      "issue_number": 2156,
+      "test_file": "generated_tests_sherlock\\test_issue_2156.py",
+      "suggested_path": "tests/test_issue_2156.py",
+      "pre_fix_sha": "7443de18e9091f334acd6c6e7387e2d3d1c8b8ac",
+      "merge_commit_sha": "923fa4cd0ebe25f3e4a3410a2074c5e07374a6d4",
+      "generated_at": "2026-04-10T22:51:20.021115"
+    },
+    "2140": {
+      "issue_number": 2140,
+      "test_file": "generated_tests_sherlock\\test_issue_2140.py",
+      "suggested_path": "tests/test_issue_2140.py",
+      "pre_fix_sha": "945a364970852a477f0796a5569627c12a7bb470",
+      "merge_commit_sha": "e5ad3c471b5090c1b025e6c7e99f3bddaf776858",
+      "generated_at": "2026-04-10T22:51:35.656108"
+    },
+    "2017": {
+      "issue_number": 2017,
+      "test_file": "generated_tests_sherlock\\test_issue_2017.py",
+      "suggested_path": "tests/test_issue_2017.py",
+      "pre_fix_sha": "f794e238a05d64f8ca30851655b6974f6d60dd5c",
+      "merge_commit_sha": "081b03f32f296d4a564d25039d877a3370ae2ec8",
+      "generated_at": "2026-04-10T22:52:03.531526"
+    },
+    "2114": {
+      "issue_number": 2114,
+      "test_file": "generated_tests_sherlock\\test_issue_2114.py",
+      "suggested_path": "tests/test_issue_2114.py",
+      "pre_fix_sha": "f794e238a05d64f8ca30851655b6974f6d60dd5c",
+      "merge_commit_sha": "1bee510a9f6663e3ae8dcf540b79d6abe0c41265",
+      "generated_at": "2026-04-10T22:52:21.562173"
+    },
+    "2103": {
+      "issue_number": 2103,
+      "test_file": "generated_tests_sherlock\\test_issue_2103.py",
+      "suggested_path": "tests/test_issue_2103.py",
+      "pre_fix_sha": "f6bb60881c9fe1039e2e25913ab0195972c26332",
+      "merge_commit_sha": "5abd75893c9a8ee98d74f0eaa8694ba0c46b276a",
+      "generated_at": "2026-04-10T22:53:05.586273"
+    },
+    "2108": {
+      "issue_number": 2108,
+      "test_file": "generated_tests_sherlock\\test_issue_2108.py",
+      "suggested_path": "tests/test_issue_2108.py",
+      "pre_fix_sha": "d0c8282e5efc36f61dcbb107edbabb6ff5b28939",
+      "merge_commit_sha": "c7f935099e70cc50c009979814979a0f5e232445",
+      "generated_at": "2026-04-10T22:53:25.330919"
+    },
+    "1336": {
+      "issue_number": 1336,
+      "test_file": "generated_tests_sherlock\\test_issue_1336.py",
+      "suggested_path": "tests/test_issue_1336.py",
+      "pre_fix_sha": "2ea9addce8e3fedc9fd6da5d98c4fd41770f8e56",
+      "merge_commit_sha": "4c5353b31eb8c9130ba2fb79eb51b8a11e219957",
+      "generated_at": "2026-04-10T22:54:00.553475"
+    },
+    "2102": {
+      "issue_number": 2102,
+      "test_file": "generated_tests_sherlock\\test_issue_2102.py",
+      "suggested_path": "tests/test_issue_2102.py",
+      "pre_fix_sha": "c470cabe7c04aa827720b68c547262c101d88b95",
+      "merge_commit_sha": "c9394451fba9de8ddee88e16f146337ee305d09d",
+      "generated_at": "2026-04-10T22:54:32.165730"
+    },
+    "1848": {
+      "issue_number": 1848,
+      "test_file": "generated_tests_sherlock\\test_issue_1848.py",
+      "suggested_path": "tests/test_issue_1848.py",
+      "pre_fix_sha": "f5796c24b3230a6af559cfb4e11b8df52964d8bb",
+      "merge_commit_sha": "5c7debec384daefc5a341fb02045cdd73b5e8856",
+      "generated_at": "2026-04-10T22:55:00.911692"
+    },
+    "1780": {
+      "issue_number": 1780,
+      "test_file": "generated_tests_sherlock\\test_issue_1780.py",
+      "suggested_path": "tests/test_issue_1780.py",
+      "pre_fix_sha": "b7cd7ab72af7ef7e3bcd510545a4b71e84e0d82f",
+      "merge_commit_sha": "90b139e671afed66d3b7f94b32b64671e06c3608",
+      "generated_at": "2026-04-10T22:55:17.795344"
+    },
+    "2091": {
+      "issue_number": 2091,
+      "test_file": "generated_tests_sherlock\\test_issue_2091.py",
+      "suggested_path": "tests/test_issue_2091.py",
+      "pre_fix_sha": "122082a602bab6bf7e04840e9b7510a2b259aaac",
+      "merge_commit_sha": "667289a23aa2561daeb55822c9377f4b50aebf88",
+      "generated_at": "2026-04-10T22:55:50.055324"
+    },
+    "1872": {
+      "issue_number": 1872,
+      "test_file": "generated_tests_sherlock\\test_issue_1872.py",
+      "suggested_path": "tests/test_issue_1872.py",
+      "pre_fix_sha": "55c680fde1d6eb94e55870e1be6243c88732cea8",
+      "merge_commit_sha": "1aa71af4c342e6f119cd8ec4291a811810fff018",
+      "generated_at": "2026-04-10T22:56:02.090910"
+    },
+    "1804": {
+      "issue_number": 1804,
+      "test_file": "generated_tests_sherlock\\test_issue_1804.py",
+      "suggested_path": "tests/test_issue_1804.py",
+      "pre_fix_sha": "9137ee4f090b9176342061d1a76943b4a5effb43",
+      "merge_commit_sha": "60db9a406fc92a0f73785583442af35f077848a6",
+      "generated_at": "2026-04-10T22:56:23.777846"
+    },
+    "1878": {
+      "issue_number": 1878,
+      "test_file": "generated_tests_sherlock\\test_issue_1878.py",
+      "suggested_path": "tests/test_issue_1878.py",
+      "pre_fix_sha": "9137ee4f090b9176342061d1a76943b4a5effb43",
+      "merge_commit_sha": "482982c4e4700ff074099fe0b4a03de36b090d21",
+      "generated_at": "2026-04-10T22:57:11.261892"
+    },
+    "2027": {
+      "issue_number": 2027,
+      "test_file": "generated_tests_sherlock\\test_issue_2027.py",
+      "suggested_path": "tests/test_issue_2027.py",
+      "pre_fix_sha": "9137ee4f090b9176342061d1a76943b4a5effb43",
+      "merge_commit_sha": "482982c4e4700ff074099fe0b4a03de36b090d21",
+      "generated_at": "2026-04-10T22:59:02.307845"
+    },
+    "1966": {
+      "issue_number": 1966,
+      "test_file": "generated_tests_sherlock\\test_issue_1966.py",
+      "suggested_path": "tests/test_issue_1966.py",
+      "pre_fix_sha": "9137ee4f090b9176342061d1a76943b4a5effb43",
+      "merge_commit_sha": "482982c4e4700ff074099fe0b4a03de36b090d21",
+      "generated_at": "2026-04-10T23:00:40.031054"
+    },
+    "1968": {
+      "issue_number": 1968,
+      "test_file": "generated_tests_sherlock\\test_issue_1968.py",
+      "suggested_path": "tests/test_issue_1968.py",
+      "pre_fix_sha": "8965cf12e3df28ee78a5d01da14b8aec40d8e8b4",
+      "merge_commit_sha": "e3a09f8bf185d62bad8781e36fb64fa9637ba3d0",
+      "generated_at": "2026-04-10T23:01:09.497721"
+    },
+    "1960": {
+      "issue_number": 1960,
+      "test_file": "generated_tests_sherlock\\test_issue_1960.py",
+      "suggested_path": "tests/test_issue_1960.py",
+      "pre_fix_sha": "4525fb48ad90d95cb7b9d7f01a93f226242cde81",
+      "merge_commit_sha": "2813b91bcb87a487eea440d48f08d11424733f91",
+      "generated_at": "2026-04-10T23:01:37.682052"
+    },
+    "1189": {
+      "issue_number": 1189,
+      "test_file": "generated_tests_sherlock\\test_issue_1189.py",
+      "suggested_path": "tests/test_issue_1189.py",
+      "pre_fix_sha": "2a9297f2444f912c354168c6c0df1c782edace0e",
+      "merge_commit_sha": "fccf3a02942334a722bcd0520d3c14cc925bc628",
+      "generated_at": "2026-04-10T23:01:59.827154"
+    },
+    "1777": {
+      "issue_number": 1777,
+      "test_file": "generated_tests_sherlock\\test_issue_1777.py",
+      "suggested_path": "tests/test_issue_1777.py",
+      "pre_fix_sha": "b7cd7ab72af7ef7e3bcd510545a4b71e84e0d82f",
+      "merge_commit_sha": "09aa53e9ec07a69c4cb23e17b0d4bdf208419f40",
+      "generated_at": "2026-04-10T23:02:43.871689"
+    },
+    "1836": {
+      "issue_number": 1836,
+      "test_file": "generated_tests_sherlock\\test_issue_1836.py",
+      "suggested_path": "tests/test_issue_1836.py",
+      "pre_fix_sha": "db6088361a4d4182959e1a0990639ffbffa5f3af",
+      "merge_commit_sha": "cf171c7b7292adebb2f14cc3e8fde447f424c499",
+      "generated_at": "2026-04-10T23:03:07.459106"
+    },
+    "1835": {
+      "issue_number": 1835,
+      "test_file": "generated_tests_sherlock\\test_issue_1835.py",
+      "suggested_path": "tests/test_issue_1835.py",
+      "pre_fix_sha": "b7cd7ab72af7ef7e3bcd510545a4b71e84e0d82f",
+      "merge_commit_sha": "09aa53e9ec07a69c4cb23e17b0d4bdf208419f40",
+      "generated_at": "2026-04-10T23:03:57.509832"
+    },
+    "1838": {
+      "issue_number": 1838,
+      "test_file": "generated_tests_sherlock\\test_issue_1838.py",
+      "suggested_path": "tests/test_issue_1838.py",
+      "pre_fix_sha": "b7cd7ab72af7ef7e3bcd510545a4b71e84e0d82f",
+      "merge_commit_sha": "09aa53e9ec07a69c4cb23e17b0d4bdf208419f40",
+      "generated_at": "2026-04-10T23:04:33.526809"
+    },
+    "1837": {
+      "issue_number": 1837,
+      "test_file": "generated_tests_sherlock\\test_issue_1837.py",
+      "suggested_path": "tests/test_issue_1837.py",
+      "pre_fix_sha": "b7cd7ab72af7ef7e3bcd510545a4b71e84e0d82f",
+      "merge_commit_sha": "09aa53e9ec07a69c4cb23e17b0d4bdf208419f40",
+      "generated_at": "2026-04-10T23:05:13.562015"
+    },
+    "165": {
+      "issue_number": 165,
+      "test_file": "generated_tests_sherlock\\test_issue_165.py",
+      "suggested_path": "tests/test_issue_165.py",
+      "pre_fix_sha": "a4c0fb05aa1873d06c3740b7f19df82c90a814d4",
+      "merge_commit_sha": "bd69d1776167ed8640d75bc528800ad4d588d1f5",
+      "generated_at": "2026-04-10T23:05:34.413629"
+    },
+    "1431": {
+      "issue_number": 1431,
+      "test_file": "generated_tests_sherlock\\test_issue_1431.py",
+      "suggested_path": "tests/test_issue_1431.py",
+      "pre_fix_sha": "afc639b1aa4ede6afba30ba9571639476ebc47c3",
+      "merge_commit_sha": "83c4273776d9d9a64b6ae9a710ee716497b15655",
+      "generated_at": "2026-04-10T23:06:17.906454"
+    },
+    "522": {
+      "issue_number": 522,
+      "test_file": "generated_tests_sherlock\\test_issue_522.py",
+      "suggested_path": "tests/test_issue_522.py",
+      "pre_fix_sha": "cb8e8d49f11c9cd72baff66259b9373439dfe37b",
+      "merge_commit_sha": "d3981ddf1a7ee7ce70bed6a86a31a3bd365eaaf1",
+      "generated_at": "2026-04-10T23:06:47.626788"
+    },
+    "913": {
+      "issue_number": 913,
+      "test_file": "generated_tests_sherlock\\test_issue_913.py",
+      "suggested_path": "tests/test_issue_913.py",
+      "pre_fix_sha": "253ffa8b068c9a259a7f389a37fb17ff10296743",
+      "merge_commit_sha": "608e1c016f89f333e0f57fb7126917472a6644e6",
+      "generated_at": "2026-04-10T23:07:03.426902"
+    },
+    "1291": {
+      "issue_number": 1291,
+      "test_file": "generated_tests_sherlock\\test_issue_1291.py",
+      "suggested_path": "tests/test_issue_1291.py",
+      "pre_fix_sha": "2ea9addce8e3fedc9fd6da5d98c4fd41770f8e56",
+      "merge_commit_sha": "531e79003ffb387321e4facd0de2082af0896038",
+      "generated_at": "2026-04-10T23:07:28.055999"
+    },
+    "1639": {
+      "issue_number": 1639,
+      "test_file": "generated_tests_sherlock\\test_issue_1639.py",
+      "suggested_path": "tests/test_issue_1639.py",
+      "pre_fix_sha": "3a25c0bf022948fb94e447198867992db25c12ab",
+      "merge_commit_sha": "9ea08b2c7357da45f648469d4746dc0a4c4cefaf",
+      "generated_at": "2026-04-10T23:07:58.802506"
+    },
+    "1654": {
+      "issue_number": 1654,
+      "test_file": "generated_tests_sherlock\\test_issue_1654.py",
+      "suggested_path": "tests/test_issue_1654.py",
+      "pre_fix_sha": "afc639b1aa4ede6afba30ba9571639476ebc47c3",
+      "merge_commit_sha": "139f7bdb2ad09aa81f7bf5ade7b36aafb37064a8",
+      "generated_at": "2026-04-10T23:08:23.577000"
+    },
+    "1375": {
+      "issue_number": 1375,
+      "test_file": "generated_tests_sherlock\\test_issue_1375.py",
+      "suggested_path": "tests/test_issue_1375.py",
+      "pre_fix_sha": "5aaac0b40831a65012174bebb781281be9b451bc",
+      "merge_commit_sha": "9ae89c259c1117ee3159ddfc9dbf31028c53a526",
+      "generated_at": "2026-04-10T23:08:47.940028"
+    },
+    "1447": {
+      "issue_number": 1447,
+      "test_file": "generated_tests_sherlock\\test_issue_1447.py",
+      "suggested_path": "tests/test_issue_1447.py",
+      "pre_fix_sha": "471e3f7d4a31174f42dceba0f135bb0e2ea10d89",
+      "merge_commit_sha": "3923551def06591439c01c7856f5a16b12a67777",
+      "generated_at": "2026-04-10T23:09:07.162069"
+    },
+    "1561": {
+      "issue_number": 1561,
+      "test_file": "generated_tests_sherlock\\test_issue_1561.py",
+      "suggested_path": "tests/test_issue_1561.py",
+      "pre_fix_sha": "c58ebd946a24f58396f6dfc3c0415bd2e01d2824",
+      "merge_commit_sha": "fbda82be558e01d2ffaa79160dc190c26c406f91",
+      "generated_at": "2026-04-10T23:09:20.742012"
+    },
+    "1628": {
+      "issue_number": 1628,
+      "test_file": "generated_tests_sherlock\\test_issue_1628.py",
+      "suggested_path": "tests/test_issue_1628.py",
+      "pre_fix_sha": "be42ae729aad9ddf937bcfed028f1205a91e7f11",
+      "merge_commit_sha": "1c64c28238d1d977ae7ee8b6082af035b4c8f058",
+      "generated_at": "2026-04-10T23:09:51.397098"
+    },
+    "1559": {
+      "issue_number": 1559,
+      "test_file": "generated_tests_sherlock\\test_issue_1559.py",
+      "suggested_path": "tests/test_issue_1559.py",
+      "pre_fix_sha": "a16f6315e431b764b71f54d8082429c0a5d1d6bc",
+      "merge_commit_sha": "6544c3beca288e01c439d7a464d7d8778f6dd6b9",
+      "generated_at": "2026-04-10T23:10:05.844978"
+    },
+    "1529": {
+      "issue_number": 1529,
+      "test_file": "generated_tests_sherlock\\test_issue_1529.py",
+      "suggested_path": "tests/test_issue_1529.py",
+      "pre_fix_sha": "a721ae22673f7869f3a25c48658356cf90ba7860",
+      "merge_commit_sha": "7a1a018636d1dd4b0658cbc937b6314970ab37cd",
+      "generated_at": "2026-04-10T23:10:25.565794"
+    },
+    "1284": {
+      "issue_number": 1284,
+      "test_file": "generated_tests_sherlock\\test_issue_1284.py",
+      "suggested_path": "tests/test_issue_1284.py",
+      "pre_fix_sha": "ea9a71f6a53c09bab637a9c1c58a158b1be1a28d",
+      "merge_commit_sha": "dee7feb9b119256cdab18a3cecaa28d2364b8f1f",
+      "generated_at": "2026-04-10T23:10:53.618038"
+    },
+    "1519": {
+      "issue_number": 1519,
+      "test_file": "generated_tests_sherlock\\test_issue_1519.py",
+      "suggested_path": "tests/test_issue_1519.py",
+      "pre_fix_sha": "11b519b7ad39f89ebd14da69fb9880269dc2c8ce",
+      "merge_commit_sha": "90436739409d0ae214b13303998d1a40b8664aca",
+      "generated_at": "2026-04-10T23:11:42.551576"
+    },
+    "1475": {
+      "issue_number": 1475,
+      "test_file": "generated_tests_sherlock\\test_issue_1475.py",
+      "suggested_path": "tests/test_issue_1475.py",
+      "pre_fix_sha": "ba848917fed4ec8cd6e3ae1fe6aaf8717bfcbccc",
+      "merge_commit_sha": "0ebf9c8e045fcf27c0c1d25164dfd5621a5aeae0",
+      "generated_at": "2026-04-10T23:12:08.427257"
+    },
+    "1504": {
+      "issue_number": 1504,
+      "test_file": "generated_tests_sherlock\\test_issue_1504.py",
+      "suggested_path": "tests/test_issue_1504.py",
+      "pre_fix_sha": "040f0e6b367070891c154c18d693b4eee9113e55",
+      "merge_commit_sha": "943af3fff59a814505c4f0d2d1ef85a5a005b955",
+      "generated_at": "2026-04-10T23:12:28.635158"
+    },
+    "1510": {
+      "issue_number": 1510,
+      "test_file": "generated_tests_sherlock\\test_issue_1510.py",
+      "suggested_path": "tests/test_issue_1510.py",
+      "pre_fix_sha": "0ebf9c8e045fcf27c0c1d25164dfd5621a5aeae0",
+      "merge_commit_sha": "b2ee394b216f77224807117c024f322354a75a33",
+      "generated_at": "2026-04-10T23:12:48.805947"
+    },
+    "1512": {
+      "issue_number": 1512,
+      "test_file": "generated_tests_sherlock\\test_issue_1512.py",
+      "suggested_path": "tests/test_issue_1512.py",
+      "pre_fix_sha": "f7843a4e93034045d9e8a0f5cb347b066aeba9e8",
+      "merge_commit_sha": "37e3fd27d9b5749bea414f66d453ff62ce72e709",
+      "generated_at": "2026-04-10T23:13:06.828346"
+    },
+    "1508": {
+      "issue_number": 1508,
+      "test_file": "generated_tests_sherlock\\test_issue_1508.py",
+      "suggested_path": "tests/test_issue_1508.py",
+      "pre_fix_sha": "8e1d5b24ef9c68e2002203db8672be8a00ad65f0",
+      "merge_commit_sha": "ed286a66d9a95a7e6bdebe6744e33dbf1dd8d667",
+      "generated_at": "2026-04-10T23:13:22.821909"
+    },
+    "1509": {
+      "issue_number": 1509,
+      "test_file": "generated_tests_sherlock\\test_issue_1509.py",
+      "suggested_path": "tests/test_issue_1509.py",
+      "pre_fix_sha": "0ebf9c8e045fcf27c0c1d25164dfd5621a5aeae0",
+      "merge_commit_sha": "4cb031225ed9054466822117807a637dd8ae5cfe",
+      "generated_at": "2026-04-10T23:13:43.896291"
+    },
+    "1486": {
+      "issue_number": 1486,
+      "test_file": "generated_tests_sherlock\\test_issue_1486.py",
+      "suggested_path": "tests/test_issue_1486.py",
+      "pre_fix_sha": "be0fdd6e29f29f4f19a824dbb82895158bed3716",
+      "merge_commit_sha": "f3bceacef9f63b71731911f1855c045bc9e27462",
+      "generated_at": "2026-04-10T23:13:58.991650"
+    },
+    "1360": {
+      "issue_number": 1360,
+      "test_file": "generated_tests_sherlock\\test_issue_1360.py",
+      "suggested_path": "tests/test_issue_1360.py",
+      "pre_fix_sha": "4ed6c1060a0517cb2291e258bee0c8f5deecf1ac",
+      "merge_commit_sha": "be0fdd6e29f29f4f19a824dbb82895158bed3716",
+      "generated_at": "2026-04-10T23:14:08.831512"
+    },
+    "1395": {
+      "issue_number": 1395,
+      "test_file": "generated_tests_sherlock\\test_issue_1395.py",
+      "suggested_path": "tests/test_issue_1395.py",
+      "pre_fix_sha": "8d23adecda8dee659d71ec4a01a3011184d892b9",
+      "merge_commit_sha": "4ed6c1060a0517cb2291e258bee0c8f5deecf1ac",
+      "generated_at": "2026-04-10T23:14:30.555906"
+    },
+    "1417": {
+      "issue_number": 1417,
+      "test_file": "generated_tests_sherlock\\test_issue_1417.py",
+      "suggested_path": "tests/test_issue_1417.py",
+      "pre_fix_sha": "abce9268df749abd355be4fc9e51b48e7182c204",
+      "merge_commit_sha": "0b1597e756a5f768b3e34ba0fe54bcf9475a7cde",
+      "generated_at": "2026-04-10T23:14:48.612369"
+    },
+    "1386": {
+      "issue_number": 1386,
+      "test_file": "generated_tests_sherlock\\test_issue_1386.py",
+      "suggested_path": "tests/test_issue_1386.py",
+      "pre_fix_sha": "730d59960a0b6275c6baeb012ad7d0ac087f428a",
+      "merge_commit_sha": "5ea4e3a4a8a6e3652c28916a7462595a4de6ba6e",
+      "generated_at": "2026-04-10T23:15:14.702414"
+    },
+    "1323": {
+      "issue_number": 1323,
+      "test_file": "generated_tests_sherlock\\test_issue_1323.py",
+      "suggested_path": "tests/test_issue_1323.py",
+      "pre_fix_sha": "2a6eaf598924935fa60c53cc63264c14d1d063cb",
+      "merge_commit_sha": "b17dfde9828a46bf3b8c0013e165a0d7fb2f8795",
+      "generated_at": "2026-04-10T23:15:44.592849"
+    },
+    "654": {
+      "issue_number": 654,
+      "test_file": "generated_tests_sherlock\\test_issue_654.py",
+      "suggested_path": "tests/test_issue_654.py",
+      "pre_fix_sha": "af53bbf61c514aa8ad0d9924c17f8ca69a3e4858",
+      "merge_commit_sha": "9e273a042f04fd1a9bd0f08b42460493266f3153",
+      "generated_at": "2026-04-10T23:16:10.196252"
+    },
+    "1319": {
+      "issue_number": 1319,
+      "test_file": "generated_tests_sherlock\\test_issue_1319.py",
+      "suggested_path": "tests/test_issue_1319.py",
+      "pre_fix_sha": "718804288a30d24873b6a5431b8d3c4298288cf7",
+      "merge_commit_sha": "958ebc14748c6606c5dfc8875fc34637d4153f06",
+      "generated_at": "2026-04-10T23:16:33.318664"
+    },
+    "1318": {
+      "issue_number": 1318,
+      "test_file": "generated_tests_sherlock\\test_issue_1318.py",
+      "suggested_path": "tests/test_issue_1318.py",
+      "pre_fix_sha": "718804288a30d24873b6a5431b8d3c4298288cf7",
+      "merge_commit_sha": "958ebc14748c6606c5dfc8875fc34637d4153f06",
+      "generated_at": "2026-04-10T23:17:09.189242"
+    },
+    "1317": {
+      "issue_number": 1317,
+      "test_file": "generated_tests_sherlock\\test_issue_1317.py",
+      "suggested_path": "tests/test_issue_1317.py",
+      "pre_fix_sha": "718804288a30d24873b6a5431b8d3c4298288cf7",
+      "merge_commit_sha": "958ebc14748c6606c5dfc8875fc34637d4153f06",
+      "generated_at": "2026-04-10T23:17:44.417575"
+    },
+    "1315": {
+      "issue_number": 1315,
+      "test_file": "generated_tests_sherlock\\test_issue_1315.py",
+      "suggested_path": "tests/test_issue_1315.py",
+      "pre_fix_sha": "718804288a30d24873b6a5431b8d3c4298288cf7",
+      "merge_commit_sha": "958ebc14748c6606c5dfc8875fc34637d4153f06",
+      "generated_at": "2026-04-10T23:18:23.481257"
+    },
+    "1314": {
+      "issue_number": 1314,
+      "test_file": "generated_tests_sherlock\\test_issue_1314.py",
+      "suggested_path": "tests/test_issue_1314.py",
+      "pre_fix_sha": "718804288a30d24873b6a5431b8d3c4298288cf7",
+      "merge_commit_sha": "958ebc14748c6606c5dfc8875fc34637d4153f06",
+      "generated_at": "2026-04-10T23:19:02.931385"
+    },
+    "1305": {
+      "issue_number": 1305,
+      "test_file": "generated_tests_sherlock\\test_issue_1305.py",
+      "suggested_path": "tests/test_issue_1305.py",
+      "pre_fix_sha": "7b3cf0aaf28e0e4051dffedb6d1416b9fa9ef456",
+      "merge_commit_sha": "718804288a30d24873b6a5431b8d3c4298288cf7",
+      "generated_at": "2026-04-10T23:19:24.847815"
+    },
+    "1292": {
+      "issue_number": 1292,
+      "test_file": "generated_tests_sherlock\\test_issue_1292.py",
+      "suggested_path": "tests/test_issue_1292.py",
+      "pre_fix_sha": "ea9a71f6a53c09bab637a9c1c58a158b1be1a28d",
+      "merge_commit_sha": "65c6095c36932f981795dde6ac40e4f0b6562137",
+      "generated_at": "2026-04-10T23:19:41.265528"
+    },
+    "1264": {
+      "issue_number": 1264,
+      "test_file": "generated_tests_sherlock\\test_issue_1264.py",
+      "suggested_path": "tests/test_issue_1264.py",
+      "pre_fix_sha": "d8e5c0a409bb75c735b8db56cd33436ecd65c507",
+      "merge_commit_sha": "f6354e897ca3ea2599d80aa1a7c8e19e3db767b1",
+      "generated_at": "2026-04-10T23:19:58.917447"
+    },
+    "1034": {
+      "issue_number": 1034,
+      "test_file": "generated_tests_sherlock\\test_issue_1034.py",
+      "suggested_path": "tests/test_issue_1034.py",
+      "pre_fix_sha": "7d42be795f837dcea7711203973a26a548d6d632",
+      "merge_commit_sha": "fdc70822556712011383208b0f94647ef432b5ac",
+      "generated_at": "2026-04-10T23:20:17.948191"
+    },
+    "1174": {
+      "issue_number": 1174,
+      "test_file": "generated_tests_sherlock\\test_issue_1174.py",
+      "suggested_path": "tests/test_issue_1174.py",
+      "pre_fix_sha": "6e79254adf01294697b67aff22db12fbd924b950",
+      "merge_commit_sha": "89259e9e080b767293df2337770f36bd6608b1f8",
+      "generated_at": "2026-04-10T23:20:50.340717"
+    },
+    "934": {
+      "issue_number": 934,
+      "test_file": "generated_tests_sherlock\\test_issue_934.py",
+      "suggested_path": "tests/test_issue_934.py",
+      "pre_fix_sha": "ecf7e4d02f976c0c244beb4a0b3be688a4b9ea6a",
+      "merge_commit_sha": "952a25aeb807de7d3ad7d569f8157f4064ff7dc1",
+      "generated_at": "2026-04-10T23:21:19.667668"
+    },
+    "946": {
+      "issue_number": 946,
+      "test_file": "generated_tests_sherlock\\test_issue_946.py",
+      "suggested_path": "tests/test_issue_946.py",
+      "pre_fix_sha": "a5b3ed6b86ef9076eb202a71875e1ee55b136973",
+      "merge_commit_sha": "71456547fef4d9fa6270f778fa7c640b00c98095",
+      "generated_at": "2026-04-10T23:21:40.773794"
+    },
+    "909": {
+      "issue_number": 909,
+      "test_file": "generated_tests_sherlock\\test_issue_909.py",
+      "suggested_path": "tests/test_issue_909.py",
+      "pre_fix_sha": "ecf7e4d02f976c0c244beb4a0b3be688a4b9ea6a",
+      "merge_commit_sha": "a4512d515f43d9b37be1da97bfd581356a981b9a",
+      "generated_at": "2026-04-10T23:22:12.042174"
+    },
+    "888": {
+      "issue_number": 888,
+      "test_file": "generated_tests_sherlock\\test_issue_888.py",
+      "suggested_path": "tests/test_issue_888.py",
+      "pre_fix_sha": "f8a1c3352fc99bed70073a023d996ccfcb03e03a",
+      "merge_commit_sha": "ecf7e4d02f976c0c244beb4a0b3be688a4b9ea6a",
+      "generated_at": "2026-04-10T23:22:50.650450"
+    },
+    "826": {
+      "issue_number": 826,
+      "test_file": "generated_tests_sherlock\\test_issue_826.py",
+      "suggested_path": "tests/test_issue_826.py",
+      "pre_fix_sha": "ed008c5637d20a1a6d83eeb506144ab1364c2b1d",
+      "merge_commit_sha": "6d5614742cd43da0ef5c2f19936063f1fbb67001",
+      "generated_at": "2026-04-10T23:23:28.332359"
+    },
+    "825": {
+      "issue_number": 825,
+      "test_file": "generated_tests_sherlock\\test_issue_825.py",
+      "suggested_path": "tests/test_issue_825.py",
+      "pre_fix_sha": "ed008c5637d20a1a6d83eeb506144ab1364c2b1d",
+      "merge_commit_sha": "6d5614742cd43da0ef5c2f19936063f1fbb67001",
+      "generated_at": "2026-04-10T23:24:05.916369"
+    },
+    "824": {
+      "issue_number": 824,
+      "test_file": "generated_tests_sherlock\\test_issue_824.py",
+      "suggested_path": "tests/test_issue_824.py",
+      "pre_fix_sha": "ed008c5637d20a1a6d83eeb506144ab1364c2b1d",
+      "merge_commit_sha": "6d5614742cd43da0ef5c2f19936063f1fbb67001",
+      "generated_at": "2026-04-10T23:24:45.695263"
+    },
+    "764": {
+      "issue_number": 764,
+      "test_file": "generated_tests_sherlock\\test_issue_764.py",
+      "suggested_path": "tests/test_issue_764.py",
+      "pre_fix_sha": "6c5f2533a4ec53b6367901dbe7ad8c2cd34b3137",
+      "merge_commit_sha": "a869575f5a3424f308066680898eed218da830b2",
+      "generated_at": "2026-04-10T23:25:03.753995"
+    },
+    "785": {
+      "issue_number": 785,
+      "test_file": "generated_tests_sherlock\\test_issue_785.py",
+      "suggested_path": "tests/test_issue_785.py",
+      "pre_fix_sha": "6c5f2533a4ec53b6367901dbe7ad8c2cd34b3137",
+      "merge_commit_sha": "a869575f5a3424f308066680898eed218da830b2",
+      "generated_at": "2026-04-10T23:25:29.645797"
+    },
+    "784": {
+      "issue_number": 784,
+      "test_file": "generated_tests_sherlock\\test_issue_784.py",
+      "suggested_path": "tests/test_issue_784.py",
+      "pre_fix_sha": "6c5f2533a4ec53b6367901dbe7ad8c2cd34b3137",
+      "merge_commit_sha": "a869575f5a3424f308066680898eed218da830b2",
+      "generated_at": "2026-04-10T23:26:01.194629"
+    },
+    "777": {
+      "issue_number": 777,
+      "test_file": "generated_tests_sherlock\\test_issue_777.py",
+      "suggested_path": "tests/test_issue_777.py",
+      "pre_fix_sha": "6c5f2533a4ec53b6367901dbe7ad8c2cd34b3137",
+      "merge_commit_sha": "a869575f5a3424f308066680898eed218da830b2",
+      "generated_at": "2026-04-10T23:26:20.021283"
+    },
+    "776": {
+      "issue_number": 776,
+      "test_file": "generated_tests_sherlock\\test_issue_776.py",
+      "suggested_path": "tests/test_issue_776.py",
+      "pre_fix_sha": "6c5f2533a4ec53b6367901dbe7ad8c2cd34b3137",
+      "merge_commit_sha": "a869575f5a3424f308066680898eed218da830b2",
+      "generated_at": "2026-04-10T23:26:43.866771"
+    },
+    "433": {
+      "issue_number": 433,
+      "test_file": "generated_tests_sherlock\\test_issue_433.py",
+      "suggested_path": "tests/test_issue_433.py",
+      "pre_fix_sha": "6c5f2533a4ec53b6367901dbe7ad8c2cd34b3137",
+      "merge_commit_sha": "a869575f5a3424f308066680898eed218da830b2",
+      "generated_at": "2026-04-10T23:27:08.637972"
+    },
+    "763": {
+      "issue_number": 763,
+      "test_file": "generated_tests_sherlock\\test_issue_763.py",
+      "suggested_path": "tests/test_issue_763.py",
+      "pre_fix_sha": "a2655907389f1625540c0c643aed33bc26e63da8",
+      "merge_commit_sha": "34ba1eae2f7e8316e3319e285b91fc602ef7b7cc",
+      "generated_at": "2026-04-10T23:27:31.951781"
+    },
+    "762": {
+      "issue_number": 762,
+      "test_file": "generated_tests_sherlock\\test_issue_762.py",
+      "suggested_path": "tests/test_issue_762.py",
+      "pre_fix_sha": "a2655907389f1625540c0c643aed33bc26e63da8",
+      "merge_commit_sha": "34ba1eae2f7e8316e3319e285b91fc602ef7b7cc",
+      "generated_at": "2026-04-10T23:28:02.132780"
+    },
+    "761": {
+      "issue_number": 761,
+      "test_file": "generated_tests_sherlock\\test_issue_761.py",
+      "suggested_path": "tests/test_issue_761.py",
+      "pre_fix_sha": "a2655907389f1625540c0c643aed33bc26e63da8",
+      "merge_commit_sha": "34ba1eae2f7e8316e3319e285b91fc602ef7b7cc",
+      "generated_at": "2026-04-10T23:28:34.306739"
+    },
+    "295": {
+      "issue_number": 295,
+      "test_file": "generated_tests_sherlock\\test_issue_295.py",
+      "suggested_path": "tests/test_issue_295.py",
+      "pre_fix_sha": "5d4aa6f0f7f6aedddd759cf35ae7cb76a56ae182",
+      "merge_commit_sha": "e5f0312deee3e0853487ecc12fd50cdb56d2a539",
+      "generated_at": "2026-04-10T23:29:04.311321"
+    },
+    "725": {
+      "issue_number": 725,
+      "test_file": "generated_tests_sherlock\\test_issue_725.py",
+      "suggested_path": "tests/test_issue_725.py",
+      "pre_fix_sha": "c32511eba5f70113d265023d99198e2e18d9ffba",
+      "merge_commit_sha": "bedec6b9b7e88c1851b7f3ffba232930cd72297a",
+      "generated_at": "2026-04-10T23:29:35.107126"
+    },
+    "413": {
+      "issue_number": 413,
+      "test_file": "generated_tests_sherlock\\test_issue_413.py",
+      "suggested_path": "tests/test_issue_413.py",
+      "pre_fix_sha": "356ba76fd2a625e09602f9c0a0d69750dc15b6a2",
+      "merge_commit_sha": "8d7e72d9341c13a510aa597167cf36cb0f0b25eb",
+      "generated_at": "2026-04-10T23:29:55.121800"
+    },
+    "525": {
+      "issue_number": 525,
+      "test_file": "generated_tests_sherlock\\test_issue_525.py",
+      "suggested_path": "tests/test_issue_525.py",
+      "pre_fix_sha": "8fd7518f7d03e3ba29296c0fd7394960620eb67c",
+      "merge_commit_sha": "68a5d80be9c393ec0c4b21cd2d6eaf3dca947c08",
+      "generated_at": "2026-04-10T23:30:13.111525"
+    },
+    "610": {
+      "issue_number": 610,
+      "test_file": "generated_tests_sherlock\\test_issue_610.py",
+      "suggested_path": "tests/test_issue_610.py",
+      "pre_fix_sha": "4718b20a54676ab205442e3cf0444927aedf9bdb",
+      "merge_commit_sha": "5b295647b287a4d7ad8ce3f07b3a1647f7d81434",
+      "generated_at": "2026-04-10T23:30:36.980404"
+    },
+    "609": {
+      "issue_number": 609,
+      "test_file": "generated_tests_sherlock\\test_issue_609.py",
+      "suggested_path": "tests/test_issue_609.py",
+      "pre_fix_sha": "ea843cb7ebc3304eaa9a940c64b0c1cb7076969b",
+      "merge_commit_sha": "25b33827c676716fedc198fd3882488237d11a75",
+      "generated_at": "2026-04-10T23:30:51.581393"
+    },
+    "647": {
+      "issue_number": 647,
+      "test_file": "generated_tests_sherlock\\test_issue_647.py",
+      "suggested_path": "tests/test_issue_647.py",
+      "pre_fix_sha": "1e20c5dd69dc3612d9f7421f4f273ef366d4457f",
+      "merge_commit_sha": "59da92b6d906d585c9d962c2f8bdc2911b84b744",
+      "generated_at": "2026-04-10T23:31:09.925576"
+    },
+    "680": {
+      "issue_number": 680,
+      "test_file": "generated_tests_sherlock\\test_issue_680.py",
+      "suggested_path": "tests/test_issue_680.py",
+      "pre_fix_sha": "38c987e4ea29b5d4b56c5c83cf930f5b3ec396cd",
+      "merge_commit_sha": "ca5c08a58aa845e72691b16d583d4f9b0bcb35a0",
+      "generated_at": "2026-04-10T23:31:33.382853"
+    },
+    "643": {
+      "issue_number": 643,
+      "test_file": "generated_tests_sherlock\\test_issue_643.py",
+      "suggested_path": "tests/test_issue_643.py",
+      "pre_fix_sha": "f3180b73a031013397878ea7fcb63d85baea8d98",
+      "merge_commit_sha": "db52caea795429e3960a6fb6ed42d6afd1795f31",
+      "generated_at": "2026-04-10T23:31:52.029053"
+    },
+    "235": {
+      "issue_number": 235,
+      "test_file": "generated_tests_sherlock\\test_issue_235.py",
+      "suggested_path": "tests/test_issue_235.py",
+      "pre_fix_sha": "83fe8f0f99594d7e9d1c562127fed7388391542b",
+      "merge_commit_sha": "6146a8040bf2a99785748d9893a80da5601dcce2",
+      "generated_at": "2026-04-10T23:32:26.886877"
+    },
+    "520": {
+      "issue_number": 520,
+      "test_file": "generated_tests_sherlock\\test_issue_520.py",
+      "suggested_path": "tests/test_issue_520.py",
+      "pre_fix_sha": "e781ed5e260e1fdb58410a3103adb2b95ce547c8",
+      "merge_commit_sha": "a1321b81e444a33b82425425b3b745059aa31b59",
+      "generated_at": "2026-04-10T23:32:51.783061"
+    },
+    "502": {
+      "issue_number": 502,
+      "test_file": "generated_tests_sherlock\\test_issue_502.py",
+      "suggested_path": "tests/test_issue_502.py",
+      "pre_fix_sha": "e781ed5e260e1fdb58410a3103adb2b95ce547c8",
+      "merge_commit_sha": "a1321b81e444a33b82425425b3b745059aa31b59",
+      "generated_at": "2026-04-10T23:33:18.736271"
+    },
+    "561": {
+      "issue_number": 561,
+      "test_file": "generated_tests_sherlock\\test_issue_561.py",
+      "suggested_path": "tests/test_issue_561.py",
+      "pre_fix_sha": "ee159af75ad56a872f7d24cff3df8c37012c4e82",
+      "merge_commit_sha": "be5f91ae6f50aca80276ac1c919dc72844ffa860",
+      "generated_at": "2026-04-10T23:33:43.936730"
+    },
+    "532": {
+      "issue_number": 532,
+      "test_file": "generated_tests_sherlock\\test_issue_532.py",
+      "suggested_path": "tests/test_issue_532.py",
+      "pre_fix_sha": "7be51c7836b80e5b3a6b7a99f949030e0c09629b",
+      "merge_commit_sha": "e0c590b3aa4fddd5cd6788386c7f897141535425",
+      "generated_at": "2026-04-10T23:34:03.384128"
+    },
+    "528": {
+      "issue_number": 528,
+      "test_file": "generated_tests_sherlock\\test_issue_528.py",
+      "suggested_path": "tests/test_issue_528.py",
+      "pre_fix_sha": "efcf494c0b9d7ffce40d00f8ce8ae5a8b2110fa9",
+      "merge_commit_sha": "e96fcf75113bc13cd7ad399394c1b2346b1a6919",
+      "generated_at": "2026-04-10T23:34:43.681901"
+    },
+    "357": {
+      "issue_number": 357,
+      "test_file": "generated_tests_sherlock\\test_issue_357.py",
+      "suggested_path": "tests/test_issue_357.py",
+      "pre_fix_sha": "2e9c700107c65d558be2ce2a244727f288099356",
+      "merge_commit_sha": "e2433993fa4964f66ed1d1a2e8d4c0e9d2bef117",
+      "generated_at": "2026-04-10T23:35:21.787295"
+    },
+    "509": {
+      "issue_number": 509,
+      "test_file": "generated_tests_sherlock\\test_issue_509.py",
+      "suggested_path": "tests/test_issue_509.py",
+      "pre_fix_sha": "22bf99a988c2b2f355d3664657e4799ba316df1f",
+      "merge_commit_sha": "92f35437df32e5c721758d8192ff0d2804ab3970",
+      "generated_at": "2026-04-10T23:35:34.016204"
+    },
+    "496": {
+      "issue_number": 496,
+      "test_file": "generated_tests_sherlock\\test_issue_496.py",
+      "suggested_path": "tests/test_issue_496.py",
+      "pre_fix_sha": "514ce0cb08d49274bb2cdc07c64b01193f48e4c1",
+      "merge_commit_sha": "f7b5fb45bd65a78c2126e98a5492629dbbc1008e",
+      "generated_at": "2026-04-10T23:35:56.311702"
+    },
+    "480": {
+      "issue_number": 480,
+      "test_file": "generated_tests_sherlock\\test_issue_480.py",
+      "suggested_path": "tests/test_issue_480.py",
+      "pre_fix_sha": "5123bf1f743b984e857bf0dc76d32b5a5e52f30e",
+      "merge_commit_sha": "37cc116dd996bdea86701038a637e94c08c65964",
+      "generated_at": "2026-04-10T23:36:30.121535"
+    },
+    "479": {
+      "issue_number": 479,
+      "test_file": "generated_tests_sherlock\\test_issue_479.py",
+      "suggested_path": "tests/test_issue_479.py",
+      "pre_fix_sha": "5123bf1f743b984e857bf0dc76d32b5a5e52f30e",
+      "merge_commit_sha": "37cc116dd996bdea86701038a637e94c08c65964",
+      "generated_at": "2026-04-10T23:36:59.412517"
+    },
+    "487": {
+      "issue_number": 487,
+      "test_file": "generated_tests_sherlock\\test_issue_487.py",
+      "suggested_path": "tests/test_issue_487.py",
+      "pre_fix_sha": "8c289b1db3f5276619418383312ce5a2619b5a1a",
+      "merge_commit_sha": "5123bf1f743b984e857bf0dc76d32b5a5e52f30e",
+      "generated_at": "2026-04-10T23:37:43.986565"
+    },
+    "478": {
+      "issue_number": 478,
+      "test_file": "generated_tests_sherlock\\test_issue_478.py",
+      "suggested_path": "tests/test_issue_478.py",
+      "pre_fix_sha": "deabd42a08a1f11394c17330fcaf7d4f5e1731e6",
+      "merge_commit_sha": "d47a8b6f723501010c67761b3228bcb2faccc425",
+      "generated_at": "2026-04-10T23:39:45.289691"
+    },
+    "476": {
+      "issue_number": 476,
+      "test_file": "generated_tests_sherlock\\test_issue_476.py",
+      "suggested_path": "tests/test_issue_476.py",
+      "pre_fix_sha": "deabd42a08a1f11394c17330fcaf7d4f5e1731e6",
+      "merge_commit_sha": "d47a8b6f723501010c67761b3228bcb2faccc425",
+      "generated_at": "2026-04-10T23:41:09.257449"
+    },
+    "485": {
+      "issue_number": 485,
+      "test_file": "generated_tests_sherlock\\test_issue_485.py",
+      "suggested_path": "tests/test_issue_485.py",
+      "pre_fix_sha": "deabd42a08a1f11394c17330fcaf7d4f5e1731e6",
+      "merge_commit_sha": "d47a8b6f723501010c67761b3228bcb2faccc425",
+      "generated_at": "2026-04-10T23:42:37.155890"
+    },
+    "443": {
+      "issue_number": 443,
+      "test_file": "generated_tests_sherlock\\test_issue_443.py",
+      "suggested_path": "tests/test_issue_443.py",
+      "pre_fix_sha": "e6642737462aaadf2d1f36ea0d417b8cf8a40541",
+      "merge_commit_sha": "3eb478e58fa1e9d8b86f84059820ab6c9fb770e1",
+      "generated_at": "2026-04-10T23:44:07.601849"
+    },
+    "358": {
+      "issue_number": 358,
+      "test_file": "generated_tests_sherlock\\test_issue_358.py",
+      "suggested_path": "tests/test_issue_358.py",
+      "pre_fix_sha": "d6410268eeec8be60962dceb7d9aa510642eebc0",
+      "merge_commit_sha": "b4dafa1742eb5a5708c2bea051a82c2332b069dc",
+      "generated_at": "2026-04-10T23:45:03.056217"
+    },
+    "323": {
+      "issue_number": 323,
+      "test_file": "generated_tests_sherlock\\test_issue_323.py",
+      "suggested_path": "tests/test_issue_323.py",
+      "pre_fix_sha": "2e9c700107c65d558be2ce2a244727f288099356",
+      "merge_commit_sha": "e2433993fa4964f66ed1d1a2e8d4c0e9d2bef117",
+      "generated_at": "2026-04-10T23:45:29.381152"
+    },
+    "447": {
+      "issue_number": 447,
+      "test_file": "generated_tests_sherlock\\test_issue_447.py",
+      "suggested_path": "tests/test_issue_447.py",
+      "pre_fix_sha": "d9c6a987a4012f4b239915eb25d7a9b3ef2b5d73",
+      "merge_commit_sha": "937f5624561f255bf4fdca3108ffdaa5d0046841",
+      "generated_at": "2026-04-10T23:45:47.606339"
+    },
+    "440": {
+      "issue_number": 440,
+      "test_file": "generated_tests_sherlock\\test_issue_440.py",
+      "suggested_path": "tests/test_issue_440.py",
+      "pre_fix_sha": "a6f78844807d94374514d482487c23eb5cb52cf8",
+      "merge_commit_sha": "d9c6a987a4012f4b239915eb25d7a9b3ef2b5d73",
+      "generated_at": "2026-04-10T23:46:06.837271"
+    },
+    "439": {
+      "issue_number": 439,
+      "test_file": "generated_tests_sherlock\\test_issue_439.py",
+      "suggested_path": "tests/test_issue_439.py",
+      "pre_fix_sha": "a6f78844807d94374514d482487c23eb5cb52cf8",
+      "merge_commit_sha": "d9c6a987a4012f4b239915eb25d7a9b3ef2b5d73",
+      "generated_at": "2026-04-10T23:46:28.052780"
+    },
+    "438": {
+      "issue_number": 438,
+      "test_file": "generated_tests_sherlock\\test_issue_438.py",
+      "suggested_path": "tests/test_issue_438.py",
+      "pre_fix_sha": "a6f78844807d94374514d482487c23eb5cb52cf8",
+      "merge_commit_sha": "d9c6a987a4012f4b239915eb25d7a9b3ef2b5d73",
+      "generated_at": "2026-04-10T23:46:46.233959"
+    },
+    "437": {
+      "issue_number": 437,
+      "test_file": "generated_tests_sherlock\\test_issue_437.py",
+      "suggested_path": "tests/test_issue_437.py",
+      "pre_fix_sha": "a6f78844807d94374514d482487c23eb5cb52cf8",
+      "merge_commit_sha": "d9c6a987a4012f4b239915eb25d7a9b3ef2b5d73",
+      "generated_at": "2026-04-10T23:47:03.392959"
+    },
+    "436": {
+      "issue_number": 436,
+      "test_file": "generated_tests_sherlock\\test_issue_436.py",
+      "suggested_path": "tests/test_issue_436.py",
+      "pre_fix_sha": "a6f78844807d94374514d482487c23eb5cb52cf8",
+      "merge_commit_sha": "d9c6a987a4012f4b239915eb25d7a9b3ef2b5d73",
+      "generated_at": "2026-04-10T23:47:17.581644"
+    },
+    "435": {
+      "issue_number": 435,
+      "test_file": "generated_tests_sherlock\\test_issue_435.py",
+      "suggested_path": "tests/test_issue_435.py",
+      "pre_fix_sha": "a6f78844807d94374514d482487c23eb5cb52cf8",
+      "merge_commit_sha": "d9c6a987a4012f4b239915eb25d7a9b3ef2b5d73",
+      "generated_at": "2026-04-10T23:47:46.075134"
+    },
+    "420": {
+      "issue_number": 420,
+      "test_file": "generated_tests_sherlock\\test_issue_420.py",
+      "suggested_path": "tests/test_issue_420.py",
+      "pre_fix_sha": "3f74c18fdfed3c788897a511b50e6ea7537c7921",
+      "merge_commit_sha": "9b24296dc289e1b02483ff3cea9fd60a06894954",
+      "generated_at": "2026-04-10T23:48:10.126125"
+    },
+    "419": {
+      "issue_number": 419,
+      "test_file": "generated_tests_sherlock\\test_issue_419.py",
+      "suggested_path": "tests/test_issue_419.py",
+      "pre_fix_sha": "3f74c18fdfed3c788897a511b50e6ea7537c7921",
+      "merge_commit_sha": "9b24296dc289e1b02483ff3cea9fd60a06894954",
+      "generated_at": "2026-04-10T23:48:29.967642"
+    },
+    "418": {
+      "issue_number": 418,
+      "test_file": "generated_tests_sherlock\\test_issue_418.py",
+      "suggested_path": "tests/test_issue_418.py",
+      "pre_fix_sha": "3f74c18fdfed3c788897a511b50e6ea7537c7921",
+      "merge_commit_sha": "9b24296dc289e1b02483ff3cea9fd60a06894954",
+      "generated_at": "2026-04-10T23:48:51.670996"
+    },
+    "385": {
+      "issue_number": 385,
+      "test_file": "generated_tests_sherlock\\test_issue_385.py",
+      "suggested_path": "tests/test_issue_385.py",
+      "pre_fix_sha": "a5157c269913cf8709511fe4e7c09d5b720977dd",
+      "merge_commit_sha": "5ac07d0508940067e0a7e0fdd835d1e6b4ffebcd",
+      "generated_at": "2026-04-10T23:49:06.551059"
+    },
+    "376": {
+      "issue_number": 376,
+      "test_file": "generated_tests_sherlock\\test_issue_376.py",
+      "suggested_path": "tests/test_issue_376.py",
+      "pre_fix_sha": "b7d225af6d78050ad48f06c8b0cf7659a1be381e",
+      "merge_commit_sha": "bfa7dfdc72382fc0736f63efb8f78fb061c1bbd7",
+      "generated_at": "2026-04-10T23:49:25.036298"
+    },
+    "362": {
+      "issue_number": 362,
+      "test_file": "generated_tests_sherlock\\test_issue_362.py",
+      "suggested_path": "tests/test_issue_362.py",
+      "pre_fix_sha": "ad2a9359504b809e85def64a394dfd5f38c8bf45",
+      "merge_commit_sha": "81c8c6f0c45b222faa4b8e6a2181a41bacbcf489",
+      "generated_at": "2026-04-10T23:49:55.176173"
+    },
+    "344": {
+      "issue_number": 344,
+      "test_file": "generated_tests_sherlock\\test_issue_344.py",
+      "suggested_path": "tests/test_issue_344.py",
+      "pre_fix_sha": "7086eab981f7ed97ff59fb587027d81dc5e5ebf1",
+      "merge_commit_sha": "48611819041a42aaa4dc7c0fd2592d4b834e6447",
+      "generated_at": "2026-04-10T23:50:19.098727"
+    },
+    "314": {
+      "issue_number": 314,
+      "test_file": "generated_tests_sherlock\\test_issue_314.py",
+      "suggested_path": "tests/test_issue_314.py",
+      "pre_fix_sha": "6914c308a36df42929b31d0ee20cdb8dc53a1dfa",
+      "merge_commit_sha": "476b014bdd85c01ef7dbdb8e34a9920a7ca7f7c4",
+      "generated_at": "2026-04-10T23:50:47.871008"
+    },
+    "325": {
+      "issue_number": 325,
+      "test_file": "generated_tests_sherlock\\test_issue_325.py",
+      "suggested_path": "tests/test_issue_325.py",
+      "pre_fix_sha": "588616d6155edb4184e5ff8f4cf0104e0a0e2468",
+      "merge_commit_sha": "4be5b375430d6c72dee633d355865f01d3fbc0ac",
+      "generated_at": "2026-04-10T23:51:19.030510"
+    },
+    "326": {
+      "issue_number": 326,
+      "test_file": "generated_tests_sherlock\\test_issue_326.py",
+      "suggested_path": "tests/test_issue_326.py",
+      "pre_fix_sha": "588616d6155edb4184e5ff8f4cf0104e0a0e2468",
+      "merge_commit_sha": "4be5b375430d6c72dee633d355865f01d3fbc0ac",
+      "generated_at": "2026-04-10T23:51:36.900256"
+    },
+    "262": {
+      "issue_number": 262,
+      "test_file": "generated_tests_sherlock\\test_issue_262.py",
+      "suggested_path": "tests/test_issue_262.py",
+      "pre_fix_sha": "476b014bdd85c01ef7dbdb8e34a9920a7ca7f7c4",
+      "merge_commit_sha": "47354459558252a21741e760c6fe4549f3a06090",
+      "generated_at": "2026-04-10T23:51:58.648027"
+    },
+    "258": {
+      "issue_number": 258,
+      "test_file": "generated_tests_sherlock\\test_issue_258.py",
+      "suggested_path": "tests/test_issue_258.py",
+      "pre_fix_sha": "b1b561981a27fbdd71407b0d3f3f4f6846c99999",
+      "merge_commit_sha": "8125c9fc0714d338b25211365174b9f2050ccce8",
+      "generated_at": "2026-04-10T23:52:33.751955"
+    },
+    "175": {
+      "issue_number": 175,
+      "test_file": "generated_tests_sherlock\\test_issue_175.py",
+      "suggested_path": "tests/test_issue_175.py",
+      "pre_fix_sha": "c75ce71dccfb825bc5ec749e173bffad75fa2b29",
+      "merge_commit_sha": "318ff28204b0377deb25a641ddebff8a24865f60",
+      "generated_at": "2026-04-10T23:52:55.311055"
+    },
+    "141": {
+      "issue_number": 141,
+      "test_file": "generated_tests_sherlock\\test_issue_141.py",
+      "suggested_path": "tests/test_issue_141.py",
+      "pre_fix_sha": "78ade00deef268b88d4d7eff4c0b2d1e127c9163",
+      "merge_commit_sha": "8b681158bc8be0fea89bd0b402352d4bc5d3032d",
+      "generated_at": "2026-04-10T23:53:38.086488"
+    },
+    "56": {
+      "issue_number": 56,
+      "test_file": "generated_tests_sherlock\\test_issue_56.py",
+      "suggested_path": "tests/test_issue_56.py",
+      "pre_fix_sha": "e6256e70a6e30f2b859279db87fe9de71529bc4a",
+      "merge_commit_sha": "ec58514b24de84d04b7c09e1e86be37e90ca4c0c",
+      "generated_at": "2026-04-10T23:53:52.380610"
+    },
+    "238": {
+      "issue_number": 238,
+      "test_file": "generated_tests_sherlock\\test_issue_238.py",
+      "suggested_path": "tests/test_issue_238.py",
+      "pre_fix_sha": "33d0e0753750c018fd1e62d6904415c29b9f0ef2",
+      "merge_commit_sha": "810bb5ea361c616344869fcdad22001c9fdde795",
+      "generated_at": "2026-04-10T23:54:13.882553"
+    },
+    "252": {
+      "issue_number": 252,
+      "test_file": "generated_tests_sherlock\\test_issue_252.py",
+      "suggested_path": "tests/test_issue_252.py",
+      "pre_fix_sha": "805e26dc1ca024ee6588feecaf94f495eb268904",
+      "merge_commit_sha": "04613f291e9d60553838e950a983dbef84978b16",
+      "generated_at": "2026-04-10T23:54:38.973201"
+    },
+    "223": {
+      "issue_number": 223,
+      "test_file": "generated_tests_sherlock\\test_issue_223.py",
+      "suggested_path": "tests/test_issue_223.py",
+      "pre_fix_sha": "5731a7bafcaae22750c11986a7928af229cf04a8",
+      "merge_commit_sha": "82ee9c4b8b15f8dc4a95ee5958c7d1b226425204",
+      "generated_at": "2026-04-10T23:55:02.428228"
+    },
+    "232": {
+      "issue_number": 232,
+      "test_file": "generated_tests_sherlock\\test_issue_232.py",
+      "suggested_path": "tests/test_issue_232.py",
+      "pre_fix_sha": "5731a7bafcaae22750c11986a7928af229cf04a8",
+      "merge_commit_sha": "a9c0863ca3b752d5e848ea7cc4653c93e9ff3e48",
+      "generated_at": "2026-04-10T23:55:26.243074"
+    },
+    "44": {
+      "issue_number": 44,
+      "test_file": "generated_tests_sherlock\\test_issue_44.py",
+      "suggested_path": "tests/test_issue_44.py",
+      "pre_fix_sha": "992e22059a129c5d445689e8a598d7dde9c7f70c",
+      "merge_commit_sha": "ffbd5b3d4b07d46a027210b5e43af01907b6b4c4",
+      "generated_at": "2026-04-10T23:55:36.940188"
+    },
+    "87": {
+      "issue_number": 87,
+      "test_file": "generated_tests_sherlock\\test_issue_87.py",
+      "suggested_path": "tests/test_issue_87.py",
+      "pre_fix_sha": "49e2d8eb97733493aa0419ace1cdd418bf4464c4",
+      "merge_commit_sha": "ccf3b62a8765877c2304bfa89cc103d6457f9799",
+      "generated_at": "2026-04-10T23:55:56.887709"
+    },
+    "37": {
+      "issue_number": 37,
+      "test_file": "generated_tests_sherlock\\test_issue_37.py",
+      "suggested_path": "tests/test_issue_37.py",
+      "pre_fix_sha": "4596f7121eb8edcd4479a9a33c7721a2aff274f8",
+      "merge_commit_sha": "740f20ff05f48b5751ba0f8306f745fa4691681c",
+      "generated_at": "2026-04-10T23:56:24.196719"
+    },
+    "140": {
+      "issue_number": 140,
+      "test_file": "generated_tests_sherlock\\test_issue_140.py",
+      "suggested_path": "tests/test_issue_140.py",
+      "pre_fix_sha": "eec1779a3f95fe14212e5e887247620c87ed5e56",
+      "merge_commit_sha": "eae4da729411445fa963fe44e8b9ade912d1464b",
+      "generated_at": "2026-04-10T23:57:01.287883"
+    },
+    "131": {
+      "issue_number": 131,
+      "test_file": "generated_tests_sherlock\\test_issue_131.py",
+      "suggested_path": "tests/test_issue_131.py",
+      "pre_fix_sha": "2ef168d9246d5e314990141cf6132fdd817b26c2",
+      "merge_commit_sha": "1ed24f599363e17cb93a0c52432664d2cd3dd9e8",
+      "generated_at": "2026-04-10T23:57:28.290353"
+    },
+    "128": {
+      "issue_number": 128,
+      "test_file": "generated_tests_sherlock\\test_issue_128.py",
+      "suggested_path": "tests/test_issue_128.py",
+      "pre_fix_sha": "fba27cd709d684c0f5a4f644c8db71a3de6b10cb",
+      "merge_commit_sha": "8dfe820067051c54b2e3f4ef8dc75e601e770d75",
+      "generated_at": "2026-04-10T23:58:17.711379"
+    },
+    "99": {
+      "issue_number": 99,
+      "test_file": "generated_tests_sherlock\\test_issue_99.py",
+      "suggested_path": "tests/test_issue_99.py",
+      "pre_fix_sha": "93b9aa1476e899d94c0cf0d353af25ff6dd57f49",
+      "merge_commit_sha": "a42b6322287a1cb2b60a9728092e0549ce2b372e",
+      "generated_at": "2026-04-10T23:58:42.088386"
+    },
+    "115": {
+      "issue_number": 115,
+      "test_file": "generated_tests_sherlock\\test_issue_115.py",
+      "suggested_path": "tests/test_issue_115.py",
+      "pre_fix_sha": "34a0db9cd8a6b8124582587af23f77e6586ea00f",
+      "merge_commit_sha": "b245a6e5cc9b8ed82c1b18790333748fafa5ddae",
+      "generated_at": "2026-04-10T23:59:17.812118"
+    },
+    "82": {
+      "issue_number": 82,
+      "test_file": "generated_tests_sherlock\\test_issue_82.py",
+      "suggested_path": "tests/test_issue_82.py",
+      "pre_fix_sha": "2dd5a5e145439f1a38f6c7ef035fcfb2209243f0",
+      "merge_commit_sha": "d0ecb70d8484f56f7f59d6a70c898852f2716083",
+      "generated_at": "2026-04-10T23:59:51.598963"
+    },
+    "95": {
+      "issue_number": 95,
+      "test_file": "generated_tests_sherlock\\test_issue_95.py",
+      "suggested_path": "tests/test_issue_95.py",
+      "pre_fix_sha": "69cdbe83f21137b344ca4adaef3991087a805a82",
+      "merge_commit_sha": "5dc147e39a27af49f3b4bcf96c8fa9b26e840f8e",
+      "generated_at": "2026-04-11T00:00:19.891341"
+    },
+    "9": {
+      "issue_number": 9,
+      "test_file": "generated_tests_sherlock\\test_issue_9.py",
+      "suggested_path": "tests/test_issue_9.py",
+      "pre_fix_sha": "930ffd19dbc4f95d6f92d30efa75d33894cc6a80",
+      "merge_commit_sha": "7a559171386377f41d6b25bf1f3b4cf171ba0736",
+      "generated_at": "2026-04-11T00:00:47.345954"
+    },
+    "74": {
+      "issue_number": 74,
+      "test_file": "generated_tests_sherlock\\test_issue_74.py",
+      "suggested_path": "tests/test_issue_74.py",
+      "pre_fix_sha": "2cbb28e48176fd869f403df584579edb55c462a2",
+      "merge_commit_sha": "af2de2380e4f922390c9c4a9ef70e783d071fd0d",
+      "generated_at": "2026-04-11T00:01:01.391464"
+    },
+    "1999": {
+      "issue_number": 1999,
+      "test_file": "generated_tests_sherlock\\test_issue_1999.py",
+      "suggested_path": "tests/test_issue_1999.py",
+      "pre_fix_sha": "9137ee4f090b9176342061d1a76943b4a5effb43",
+      "merge_commit_sha": "482982c4e4700ff074099fe0b4a03de36b090d21",
+      "generated_at": "2026-04-11T00:40:43.086943"
+    },
+    "481": {
+      "issue_number": 481,
+      "test_file": "generated_tests_sherlock\\test_issue_481.py",
+      "suggested_path": "tests/test_issue_481.py",
+      "pre_fix_sha": "deabd42a08a1f11394c17330fcaf7d4f5e1731e6",
+      "merge_commit_sha": "d47a8b6f723501010c67761b3228bcb2faccc425",
+      "generated_at": "2026-04-11T00:41:14.606635"
+    }
+  },
+  "failed": {
+    "2248": {
+      "error": "'NoneType' object is not subscriptable",
+      "failed_at": "2026-04-11T00:38:45.622859"
+    },
+    "2137": {
+      "error": "'NoneType' object is not subscriptable",
+      "failed_at": "2026-04-11T00:38:45.945517"
+    },
+    "2113": {
+      "error": "'NoneType' object is not subscriptable",
+      "failed_at": "2026-04-11T00:38:46.316294"
+    },
+    "2071": {
+      "error": "'gbk' codec can't encode character '\\u2713' in position 8021: illegal multibyte sequence",
+      "failed_at": "2026-04-11T00:39:45.809959"
+    },
+    "1999": {
+      "error": "'gbk' codec can't encode character '\\u2713' in position 9227: illegal multibyte sequence",
+      "failed_at": "2026-04-10T22:59:56.383798"
+    },
+    "1699": {
+      "error": "'NoneType' object is not subscriptable",
+      "failed_at": "2026-04-11T00:40:43.403943"
+    },
+    "883": {
+      "error": "'NoneType' object is not subscriptable",
+      "failed_at": "2026-04-11T00:40:43.758985"
+    },
+    "1303": {
+      "error": "'NoneType' object is not subscriptable",
+      "failed_at": "2026-04-11T00:40:44.076283"
+    },
+    "1653": {
+      "error": "'NoneType' object is not subscriptable",
+      "failed_at": "2026-04-11T00:40:44.390609"
+    },
+    "1202": {
+      "error": "'NoneType' object is not subscriptable",
+      "failed_at": "2026-04-11T00:40:44.725276"
+    },
+    "988": {
+      "error": "'NoneType' object is not subscriptable",
+      "failed_at": "2026-04-11T00:40:45.041306"
+    },
+    "481": {
+      "error": "Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': \"This request would exceed your organization's rate limit of 30,000 input tokens per minute (org: 1ac3e98b-049c-4665-9384-e4564caf0ef8, model: claude-sonnet-4-6). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase.\"}, 'request_id': 'req_011CZwHaGYBUi6AauBvqD4jj'}",
+      "failed_at": "2026-04-10T23:38:05.145775"
+    }
+  },
+  "started_at": "2026-04-10T22:27:41.800627",
+  "updated_at": "2026-04-11T00:41:14.606635"
+}

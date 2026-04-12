@@ -1,4 +1,5 @@
 # collector.py
+import argparse
 import requests
 import subprocess
 import json
@@ -12,27 +13,72 @@ HEADERS = {
     "Accept": "application/vnd.github+json"
 }
 
+import time
+
+def github_get(url, headers=HEADERS, params=None, retries=3, timeout=30):
+    """Robust GitHub API GET with timeout and retry on transient errors."""
+    for attempt in range(retries):
+        try:
+            resp = requests.get(url, headers=headers, params=params, timeout=timeout)
+            resp.raise_for_status()
+            return resp
+        except requests.exceptions.Timeout:
+            print(f"  ⏱ Timeout on attempt {attempt+1}/{retries}: {url}")
+            if attempt < retries - 1:
+                time.sleep(2 ** attempt)  # exponential backoff: 1s, 2s, 4s
+            else:
+                print(f"  ✗ Giving up after {retries} timeouts")
+                return None
+        except requests.exceptions.RequestException as e:
+            print(f"  ✗ Request error: {e}")
+            return None
+    return None
+
 def get_bug_issues(owner, repo, max_issues=50):
-    """Fetch closed bug issues that were fixed by a PR."""
+    """Fetch closed bug issues that were fixed by a PR, paginating as needed."""
     url = f"https://api.github.com/repos/{owner}/{repo}/issues"
-    params = {
-        "state": "closed",
-        "labels": "bug",
-        "per_page": min(max_issues, 100),
-        "sort": "updated",
-        "direction": "desc"
-    }
-    resp = requests.get(url, headers=HEADERS, params=params)
-    resp.raise_for_status()
-    # Filter out pull requests (GitHub API returns PRs as issues too)
-    return [i for i in resp.json() if "pull_request" not in i]
+    results = []
+    page = 1
+
+    while len(results) < max_issues:
+        batch_size = min(100, max_issues - len(results))  # never exceed 100 per page
+        params = {
+            "state": "closed",
+            "labels": "site:bug",
+            "per_page": batch_size,
+            "page": page,
+            "sort": "updated",
+            "direction": "desc",
+        }
+        resp = github_get(url, headers=HEADERS, params=params)
+        if resp is None:
+            print("  ✗ Failed to fetch issues page, stopping pagination")
+            break
+        resp.raise_for_status()
+        page_data = resp.json()
+        batch = [i for i in page_data if "pull_request" not in i]
+
+        if not batch:
+            break  # no more pages
+
+        results.extend(batch)
+        page += 1
+
+        # GitHub returned fewer than requested → we've hit the last page
+        if len(page_data) < batch_size:
+            break
+
+    return results[:max_issues]
 
 
 def find_closing_pr(owner, repo, issue_number):
     """Find the PR that closed this issue using the Timeline API."""
     url = f"https://api.github.com/repos/{owner}/{repo}/issues/{issue_number}/timeline"
     headers = {**HEADERS, "Accept": "application/vnd.github.mockingbird-preview+json"}
-    resp = requests.get(url, headers=headers)
+    resp = github_get(url, headers=headers)
+    if resp is None:
+        print(f"  ✗ Failed to fetch timeline for issue #{issue_number}")
+        return None
     resp.raise_for_status()
 
     for event in resp.json():
@@ -47,8 +93,8 @@ def find_closing_pr(owner, repo, issue_number):
             # Find PR containing this commit
             commit_sha = event["commit_id"]
             pr_url = f"https://api.github.com/repos/{owner}/{repo}/commits/{commit_sha}/pulls"
-            pr_resp = requests.get(pr_url, headers=HEADERS)
-            if pr_resp.ok and pr_resp.json():
+            pr_resp = github_get(pr_url, headers=HEADERS)
+            if pr_resp is not None and pr_resp.ok and pr_resp.json():
                 return pr_resp.json()[0]["number"]
 
     return None
@@ -56,30 +102,46 @@ def find_closing_pr(owner, repo, issue_number):
 
 def get_pr_details(owner, repo, pr_number):
     """Get PR metadata, merge commit, and diff."""
-    # PR info
     url = f"https://api.github.com/repos/{owner}/{repo}/pulls/{pr_number}"
-    pr = requests.get(url, headers=HEADERS).json()
+    pr_resp = github_get(url, headers=HEADERS)
+    if pr_resp is None:
+        print(f"  ✗ Failed to fetch PR #{pr_number} details")
+        return {
+            "pr_number": pr_number,
+            "title": None,
+            "body": None,
+            "merge_commit_sha": None,
+            "base_sha": None,
+            "head_sha": None,
+            "files_changed": [],
+            "commits": [],
+        }
+    pr = pr_resp.json()
 
-    # PR files changed (the actual diff)
     files_url = f"https://api.github.com/repos/{owner}/{repo}/pulls/{pr_number}/files"
-    files = requests.get(files_url, headers=HEADERS).json()
+    files_raw = github_get(files_url, headers=HEADERS)
+    files_resp = files_raw.json() if files_raw is not None else []
 
-    # PR commits
     commits_url = f"https://api.github.com/repos/{owner}/{repo}/pulls/{pr_number}/commits"
-    commits = requests.get(commits_url, headers=HEADERS).json()
+    commits_raw = github_get(commits_url, headers=HEADERS)
+    commits_resp = commits_raw.json() if commits_raw is not None else []
+
+    # Guard against API errors returning a dict instead of a list
+    files = files_resp if isinstance(files_resp, list) else []
+    commits = commits_resp if isinstance(commits_resp, list) else []
 
     return {
         "pr_number": pr_number,
         "title": pr.get("title"),
         "body": pr.get("body"),
         "merge_commit_sha": pr.get("merge_commit_sha"),
-        "base_sha": pr.get("base", {}).get("sha"),      # branch base
-        "head_sha": pr.get("head", {}).get("sha"),       # last commit in PR
+        "base_sha": pr.get("base", {}).get("sha"),
+        "head_sha": pr.get("head", {}).get("sha"),
         "files_changed": [
             {
                 "filename": f["filename"],
-                "status": f["status"],           # added, modified, removed
-                "patch": f.get("patch", ""),      # the diff
+                "status": f["status"],
+                "patch": f.get("patch", ""),
                 "additions": f["additions"],
                 "deletions": f["deletions"],
             }
@@ -88,12 +150,15 @@ def get_pr_details(owner, repo, pr_number):
         "commits": [c["sha"] for c in commits],
     }
 
-
 def get_commit_before_fix(owner, repo, merge_commit_sha):
     """Get the parent commit (state before the fix was applied)."""
     url = f"https://api.github.com/repos/{owner}/{repo}/commits/{merge_commit_sha}"
-    resp = requests.get(url, headers=HEADERS).json()
-    parents = resp.get("parents", [])
+    resp = github_get(url, headers=HEADERS)
+    if resp is None:
+        print(f"  ✗ Failed to fetch commit {merge_commit_sha}")
+        return None
+    data = resp.json()
+    parents = data.get("parents", [])
     if parents:
         return parents[0]["sha"]  # first parent = mainline before merge
     return None
@@ -102,10 +167,17 @@ def get_commit_before_fix(owner, repo, merge_commit_sha):
 def get_file_content_at_commit(owner, repo, filepath, commit_sha):
     """Fetch file content at a specific commit."""
     url = f"https://api.github.com/repos/{owner}/{repo}/contents/{filepath}?ref={commit_sha}"
-    resp = requests.get(url, headers=HEADERS)
+    resp = github_get(url, headers=HEADERS)
+    if resp is None:
+        return None
     if resp.status_code == 200:
         import base64
-        content = resp.json().get("content", "")
+        data = resp.json()
+        if isinstance(data, list):
+            return None  # path resolved to a directory, not a file
+        content = data.get("content", "")
+        if not content:
+            return None
         return base64.b64decode(content).decode("utf-8", errors="replace")
     return None
 
@@ -136,6 +208,7 @@ def collect_bug_data(owner, repo, max_issues=20):
 
         # Get file contents BEFORE and AFTER the fix
         files_context = []
+        skip_issue = False
         for f in pr["files_changed"]:
             before_content = get_file_content_at_commit(
                 owner, repo, f["filename"], pre_fix_sha
@@ -145,12 +218,20 @@ def collect_bug_data(owner, repo, max_issues=20):
                 owner, repo, f["filename"], pr["merge_commit_sha"]
             )
 
+            if after_content is None:
+                print(f"  ⏭ Could not fetch after_fix for {f['filename']}, skipping issue")
+                skip_issue = True
+                break
+
             files_context.append({
                 "filename": f["filename"],
                 "patch": f["patch"],
                 "before_fix": before_content,   # buggy version
                 "after_fix": after_content,      # fixed version
             })
+
+        if skip_issue:
+            continue
 
         result = {
             "issue_number": issue_number,
@@ -170,10 +251,22 @@ def collect_bug_data(owner, repo, max_issues=20):
 
 
 if __name__ == "__main__":
-    import sys
-    owner, repo = sys.argv[1].split("/")  # e.g., "facebook/react"
-    data = collect_bug_data(owner, repo)
+    parser = argparse.ArgumentParser(description="Collect bug/fix pairs from a GitHub repo.")
+    parser.add_argument("repo", help="Owner and repo in the form owner/repo (e.g. facebook/react)")
+    parser.add_argument(
+        "--max",
+        type=int,
+        default=20,
+        dest="max_issues",
+        help="Maximum number of bug issues to collect (default: 20). Paginates automatically beyond 100.",
+    )
+    args = parser.parse_args()
 
-    output_path = Path("collected_bugs.json")
+    owner, repo = args.repo.split("/")
+    print(f"Collecting up to {args.max_issues} bugs from {owner}/{repo}…\n")
+
+    data = collect_bug_data(owner, repo, max_issues=args.max_issues)
+
+    output_path = Path("collected_bugs_44_mikf_gallery.json")
     output_path.write_text(json.dumps(data, indent=2))
     print(f"\n✅ Collected {len(data)} bugs → {output_path}")

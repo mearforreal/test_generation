@@ -67,7 +67,7 @@ def generate_test(bug_data):
     prompt = build_prompt(bug_data)
 
     response = client.messages.create(
-        model="claude-sonnet-4-20250514",
+        model="claude-sonnet-4-6",
         max_tokens=4096,
         messages=[{"role": "user", "content": prompt}],
         system="You are an expert test engineer. Generate precise regression tests."
@@ -83,7 +83,7 @@ def generate_test(bug_data):
     return text
 
 
-def generate_all_tests(bugs_file="collected_bugs.json", output_dir="generated_tests"):
+def generate_all_tests(bugs_file="collected_bugs_317_agent1.json", output_dir="generated_tests_agent1"):
     """Generate tests for all collected bugs."""
     bugs = json.loads(Path(bugs_file).read_text())
     output = Path(output_dir)
